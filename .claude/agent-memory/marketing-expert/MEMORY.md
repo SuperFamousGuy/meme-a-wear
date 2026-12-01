@@ -1,4 +1,5 @@
 - [User decisions](user-decisions.md) — 4 clapping-cat designs listed 2026-10-18; no shop or social accounts yet; $0 ad budget
 - [Launch context](project_launch_context.md) — $0 ad budget, no shop or social accounts as of 2026-10-18; What's Up Brah family listed
-- [Comparable prices and source access](reference_comparable_prices.md) — Etsy/Printify prices (tee, mug, sticker, bandana, button, magnet), fees, TikTok sound limits, re-checked 2026-11-02; Etsy, Redbubble, and TeePublic block WebFetch
+- [Comparable prices and source access](reference_comparable_prices.md) — Etsy/Printify prices (tee, mug, sticker, bandana, button, magnet), fees, TikTok sound limits, re-checked 2026-12-01 (die-cut stickers lose money); Etsy, Redbubble, and TeePublic block WebFetch
+- [Kids product compliance](reference_kids_product_compliance.md) — youth tees need CPSIA certificate and tracking label; Printify support unconfirmed 2026-12-01
 - [Launch status](project_launch_status.md) — 2026-10-18: no Etsy shop, no social accounts, $0 ads; 3 designs listed

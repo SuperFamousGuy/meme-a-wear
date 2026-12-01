@@ -27,13 +27,25 @@ sources:
     platform: knowyourmeme
     published: 2026-10-28
     accessed: 2026-11-02T22:15:00Z
+  - url: https://trending.knowyourmeme.com/editorials/guides/what-does-w-chews-and-l-nibbles-mean-the-viral-mini-producer-memes-and-slang-terms-explained
+    platform: knowyourmeme
+    published: 2026-11-05
+    accessed: 2026-12-01T03:42:00Z
+  - url: https://trendhaus.ai/tiktok-trends/w-chews
+    platform: web
+    published: 2026-11-05
+    accessed: 2026-12-01T03:40:00Z
+  - url: https://x.com/ssc_globa1/status/2120294460341014606
+    platform: x
+    published: 2026-11-10
+    accessed: 2026-12-01T03:39:00Z
 references:
   - path: trends/refs/w-chews-l-nibbles.jpg
     source_url: https://i.kym-cdn.com/photos/images/original/003/340/184/b61.jpg
     shows: An X post screenshot with the caption "Is this W chews or L nibbles" above a photo of a bowl of glazed, sesame-topped chicken over rice.
 platforms: [x, instagram, tiktok]
 lifecycle:
-  stage: emerging
+  stage: saturated
   confidence: medium
   history:
     - stage: emerging
@@ -42,7 +54,13 @@ lifecycle:
     - stage: emerging
       date: 2026-11-02
       evidence: Rechecked at 22:28 UTC. The KYM entry is still a submission under research, with no new spread data. Web search found no news explainers yet. TikTok search pages now show a "W Chews Emote" tag, where people copy a hand gesture while eating.
-last_verified: 2026-11-02T22:28:00Z
+    - stage: peaking
+      date: 2026-11-05
+      evidence: KYM published a "What does W Chews mean" explainer on 2026-11-05 and covered it in its 2026-11-06 Weekly Meme Roundup. Trendhaus logged 50.3 million views on #wchews, with example videos up to 5.3 million views. The meme ran on X, TikTok, and Instagram.
+    - stage: saturated
+      date: 2026-11-10
+      evidence: Overtime filmed Mini Producer doing the trend (KYM explainer). An X news account explained the slang to a general audience on 2026-11-10. Single-purpose meme-generator sites (wchews.app, wchews.org, wchewsai.com) sell the format. I found no new dated variation after 2026-11-10.
+last_verified: 2026-12-01T03:42:00Z
 audience: Ages 13–25 on TikTok, Instagram Reels, and X who already use W and L slang. Food posters and fast-food fans.
 tone: Ironic. People use the phrases sincerely and to mock "new lingo" at the same time.
 remix_guidance:
@@ -63,6 +81,9 @@ risk:
 
 ## Notes
 
+- **Re-verification (2026-12-01T03:42Z).** I moved the stage to `saturated`. The KYM entry is unchanged since 2026-11-02 and still under research. The newest dated item I found is the SSC X post (2026-11-10, dated from its ID; I read only its search-result text). Brand use (Overtime) and generator sites show the format went commercial. I found no "overdone" posts, and my tools can't search TikTok or X directly, so `dead` isn't supported either. As slang, the phrase can outlast the meme on text designs.
+- **Confidence is medium (2026-12-01).** KYM, the @jbexte post, Trendhaus, and the SSC post agree, but none was published within three days of this check. Trendhaus credits Mini Producer on TikTok as the origin and doesn't cite KYM.
+- **Research method (2026-12-01).** The `last30days` wrapper ran but returned no evidence for related queries (Reddit 403, YouTube sign-in wall). The Bluesky API returned 403. I didn't recheck the trademark search. Risk fields keep their 2026-11-02 checks, and KYM and web search showed no new risk on 2026-12-01.
 - **Two related KYM entries.** KYM has `w-chews` (origin tweet) and `w-chews-l-nibbles` (full entry, still marked as under research). Both are one publisher.
 - **Confidence is medium.** Two independent dated sources agree: KYM (2026-11-02, recent) and the @jbexte X post. I couldn't open X directly (HTTP 402). Search results show the post text, and KYM confirms its date. The Mini Producer KYM entry is the same publisher as the main entry.
 - **Stage.** Emerging. It's under ten days old and coverage is just starting with the KYM entry. It already shows on three platforms, so it may reach `peaking` within days.

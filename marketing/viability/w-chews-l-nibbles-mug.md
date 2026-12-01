@@ -1,47 +1,43 @@
 ---
 slug: w-chews-l-nibbles-mug
-spec: designs/w-chews-l-nibbles-mug/spec.md
+spec: designs/no-go/w-chews-l-nibbles-mug/spec.md
 brief: trends/w-chews-l-nibbles.md
-brief_last_verified: 2026-11-02T22:28:00Z
-evaluated: 2026-11-02T22:30:00Z
+brief_last_verified: 2026-12-01T03:42:00Z
+evaluated: 2026-12-01T05:15:00Z
 scores:
-  timing: {score: 3, reason: "Brief is emerging with medium confidence, re-verified 2026-11-02T22:28Z, on three platforms, and may reach peaking within days (brief notes). The trend should outlast listing and promotion."}
-  market_fit: {score: 2, reason: "Brief remix_guidance names 'W chews' on a mug and a two-sided rating card, and the text is the meme, so fans read it at a glance. But target-market.md rates mug buying contested for the 13-25 core."}
-  safety: {score: 2, reason: "risk_addressed covers all four brief fields: no person, no clip, slang and food only. The brief's new risk.ip finds no USPTO filing for either phrase, but EUIPO is unknown, and open_risks still names the trademark check."}
-  competition: {score: 2, reason: "WebSearch on 2026-11-02 found no 'W chews' sticker, mug, or shirt listing. Etsy search blocks WebFetch, so Etsy itself is unconfirmed."}
-  price_margin: {score: 2, reason: "At $16.99, below the $17.81 Etsy POD mug average, a $9.24-12.80 landed cost and $2.06 in fees leave about $2.13-5.69."}
-  channel_fit: {score: 3, reason: "The meme is a caption over food photos and eating clips on TikTok, Reels, and X (brief). The store can film its own rating clips, turning the mug to W or L beside a meal, with no person's footage or borrowed audio."}
-total: 14
-gates: "Rule 3: Safety 2, no 0 scores, no 1 scores, total 14."
-recommendation: GO
-suggested_price: "$16.99, shipping built in. Comparable Etsy POD mugs average about $17.81 (Listadum, July 2026, recorded 2026-10-18)."
-revise_actions:
-  - {owner: designer, action: "Non-blocking: update risk_addressed.ip and open_risks to the brief's 2026-11-02T22:28Z risk.ip (USPTO none found via the Trademarkia mirror, EUIPO unknown), and update source_brief.last_verified, as the sticker-set spec already does."}
-  - {owner: meme-expert, action: "Non-blocking for a US launch: search EUIPO eSearch for 'W CHEWS', 'L NIBBLES', 'WCHEWS', and 'LNIBBLES', and record the result. Shared with w-chews-l-nibbles-button-set."}
+  timing: {score: 1, reason: "Brief moved to saturated with medium confidence on 2026-12-01T03:42Z. It found no new dated variation after 2026-11-10, and the slang outlasting the meme is unproven (spec open_risks)."}
+  market_fit: {score: 2, reason: "remix_guidance names 'W chews' on a mug and a two-sided rating card, and fans read the text at a glance. But target-market.md rates mug buying contested for the 13-25 core."}
+  safety: {score: 2, reason: "risk_addressed covers all four brief fields: no person, no clip, slang and food only. open_risks still names an IP concern: EUIPO is unsearched, and the US result comes from the Trademarkia mirror (brief, 2026-11-02)."}
+  competition: {score: 2, reason: "WebSearch on 2026-12-01 found no 'W chews' mug or sticker on Etsy. The brief cites generator sites that sell the format. Etsy search blocks WebFetch, so Etsy itself is unconfirmed."}
+  price_margin: {score: 2, reason: "At $16.99, below the $17.81 Etsy POD mug average, a $9.08-15.93 landed cost and $2.06 in fees leave about $5.85 with the cheapest provider and -$1.00 with the costliest."}
+  channel_fit: {score: 3, reason: "The meme is a caption over food photos and eating clips on TikTok, Reels, and X (brief). The store can film its own rating clips, turning the mug beside a meal, with no person's footage or borrowed audio."}
+total: 12
+gates: "Rule 5: total 12. Timing can't rise while the brief is saturated, and a clear EUIPO search reaches only 13."
+recommendation: NO-GO
+suggested_price: "$16.99, shipping built in, if listed anyway. Comparable Etsy POD mugs average about $17.81 (Listadum, July 2026, recorded 2026-10-18)."
+revise_actions: []
 assumptions:
-  - "Printify 11 oz white mug base $4.69-6.45 Free plan in 2026 guides (podvector.ai via WebSearch, checked 2026-11-02); an earlier 2026-11-02 check found $6.45-8.25. Range used $4.69-8.25. Not confirmed in the Printify editor."
-  - "US mug shipping about $4.55 (Printify catalog via podvector.ai, checked 2026-10-18; not re-found 2026-11-02). Landed cost $9.24-12.80."
-  - "Etsy US fees: $0.20 listing, 6.5% transaction on item and shipping, 3% + $0.25 processing. Offsite Ads 12-15% when attributed, excluded (checkoutpage.com and crosslist.com via WebSearch, checked 2026-11-02)."
-  - "The brief goes stale at 2026-11-05T22:28:00Z."
+  - "Printify 11 oz white mug from EUR 4.29 on Printify's page; $4.69 cheapest provider in 2026 guides; $8.64 on Printify's own 11 oz mug page (podvector.ai and printify.com via WebSearch, checked 2026-12-01). Not confirmed in the Printify editor."
+  - "US mug shipping $4.39 (SwiftPOD) to $7.99 (Printed Mint) first item (podvector.ai, May 2026, via WebSearch checked 2026-12-01); Printify's page showed $7.29 (recorded 2026-12-01). Landed cost $9.08-15.93."
+  - "Etsy US fees: $0.20 listing, 6.5% transaction on item and shipping, 3% + $0.25 processing. Offsite Ads 12-15% when attributed, excluded (checkoutpage.com and crosslist.com via WebSearch, checked 2026-12-01)."
+  - "The brief goes stale at 2026-12-04T03:42:00Z."
 decision: pending
 ---
 
-The recheck keeps GO at 14. The brief's new trademark result lowers the risk.
-No US federal filing exists for either phrase, and no broader match is in
-apparel. It doesn't raise Safety to 3, because EUIPO is still unknown and the
-mirror isn't legal clearance.
+NO-GO at 12, down from GO at 14 on 2026-11-02. The design didn't change. The
+trend did. The brief moved from emerging to saturated, so Timing drops from 3
+to 1, and the 2026-11-02 report's emerging-stage premise no longer holds.
 
-The spec's risk text predates the trademark search. The designer should update
-it, but the design itself needs no change.
+No single change reaches 14. A clear EUIPO search would raise Safety to 3, for
+13. Market fit stays at 2, because mugs are a contested buy for the 13-25
+core. The margin also depends on picking a low-cost mug provider.
 
-The mug is the brief's own suggestion and carries both halves of the rating.
-Mugs are a weaker buy than tees for the 13-25 core, so this works best as a
-gift and a desk item. Pick a provider with a landed cost near $11.
-
-The lowercase-casing exception needs the user's brand approval. That doesn't
-count against viability.
+The slang may outlast the meme on a text mug, as the brief suggests. If the
+user wants to test that, the user can override. The lowercase-casing exception
+would still need brand approval.
 
 Sources:
-- https://knowyourmeme.com/memes/w-chews-l-nibbles (via brief, accessed 2026-11-02)
-- https://podvector.ai/articles/printify/costs-and-charges/printify-mug-base-cost-full-breakdown-for-pod-sellers (via WebSearch, checked 2026-11-02)
-- https://checkoutpage.com/blog/etsy-fees (via WebSearch, checked 2026-11-02)
+- https://trending.knowyourmeme.com/editorials/guides/what-does-w-chews-and-l-nibbles-mean-the-viral-mini-producer-memes-and-slang-terms-explained (via brief, accessed 2026-12-01)
+- https://podvector.ai/articles/printify/costs-and-charges/printify-mug-base-cost-full-breakdown-for-pod-sellers (checked 2026-12-01)
+- https://printify.com/app/products/478/generic-brand/ceramic-mug-11oz (via WebSearch, checked 2026-12-01)
+- https://checkoutpage.com/blog/etsy-fees (checked 2026-12-01)

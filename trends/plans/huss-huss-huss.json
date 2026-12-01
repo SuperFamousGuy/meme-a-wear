@@ -1,0 +1,21 @@
+{
+  "intent": "general",
+  "freshness_mode": "strict_recent",
+  "cluster_mode": "none",
+  "subqueries": [
+    {
+      "label": "huss-meme",
+      "search_query": "huss huss huss meme",
+      "ranking_query": "Huss huss huss Roblox meme everybody goes out partying except me",
+      "sources": ["reddit", "youtube", "tiktok"],
+      "weight": 1.0
+    },
+    {
+      "label": "partying-except-me",
+      "search_query": "everybody goes out partying except me",
+      "ranking_query": "in this town everybody goes out partying except me huss",
+      "sources": ["reddit", "youtube", "tiktok"],
+      "weight": 0.8
+    }
+  ]
+}
