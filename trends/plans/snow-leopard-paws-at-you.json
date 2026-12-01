@@ -1,0 +1,21 @@
+{
+  "intent": "general",
+  "freshness_mode": "strict_recent",
+  "cluster_mode": "none",
+  "subqueries": [
+    {
+      "label": "paws-at-you",
+      "search_query": "snow leopard paws at you",
+      "ranking_query": "snow leopard paws at you meme Snowmei",
+      "sources": ["reddit", "youtube", "tiktok"],
+      "weight": 1.0
+    },
+    {
+      "label": "scientists-hi",
+      "search_query": "scientists reveal the hi",
+      "ranking_query": "scientists reveal the hi cat meme",
+      "sources": ["reddit", "youtube", "tiktok"],
+      "weight": 0.8
+    }
+  ]
+}

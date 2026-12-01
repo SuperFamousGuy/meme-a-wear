@@ -35,11 +35,15 @@ sources:
     platform: web
     published: 2026-10-27
     accessed: 2026-11-02T22:14:00Z
+  - url: https://virlo.ai/trends/while-theyre-out-partying-btw
+    platform: web
+    published: 2026-12-01
+    accessed: 2026-12-01T03:39:00Z
 references: []
 platforms: [tiktok, instagram]
 lifecycle:
   stage: peaking
-  confidence: medium
+  confidence: high
   history:
     - stage: emerging
       date: 2026-01-01
@@ -47,7 +51,10 @@ lifecycle:
     - stage: peaking
       date: 2026-10-18
       evidence: A Roblox version (2026-10-13) passed 8.5 million views in a week, and @ryu_da_sigma's burger-wrapping video (2026-10-18) passed 35 million views in three days. An Instagram Reels copy followed on 2026-10-20. KYM added an entry on 2026-10-21 and published a "What is" explainer on 2026-10-23, which Yahoo republished.
-last_verified: 2026-11-02T22:16:00Z
+    - stage: peaking
+      date: 2026-12-01
+      evidence: Virlo (2026-12-01) labels it "peaking", with 162 creators posting in the last 7 days, up about 19% from 136 the week before, and 316.6 million views across 1,320 scanned videos. The 2026-11-13 Huss Huss Huss spinoff passed 36 million views in six days (KYM).
+last_verified: 2026-12-01T03:42:00Z
 audience: Ages 13–25 on TikTok and Instagram Reels, with a strong gamer and gym crossover. Fast-food workers also post it (burger wrapping). No crochet, knitting, or other craft versions found as of 2026-10-26 (see notes).
 tone: Ironic self-mockery. Mock pride in a skill nobody needs.
 remix_guidance:
@@ -61,12 +68,15 @@ risk:
   overall: caution
   ip: None found for the phrase. Don't reproduce frames from the viral clips, which belong to their creators. The format echoes the 2016 "While You Were Partying, I Studied the Blade" meme. Use only this short caption, not that text.
   likeness: The viral clips show private individuals, so never show or trace any creator. A text-and-icon design avoids this. I deleted the reference still because every frame on the KYM cover shows part of a private person.
-  extremist_or_coded: None found. Checked KYM and web search results on 2026-10-26 and 2026-11-02.
-  tragedy_harassment_danger: None found. Checked the same sources on 2026-10-26 and 2026-11-02. The squat-mocking origin clip mimics another gym-goer, so don't copy that framing.
+  extremist_or_coded: None found. Checked KYM and web search results on 2026-10-26, 2026-11-02, and 2026-12-01. Spinoffs use "huss" panting, which can read as "huzz" slang (see huss-huss-huss); this brief's caption doesn't use it.
+  tragedy_harassment_danger: None found. Checked the same sources on 2026-10-26, 2026-11-02, and 2026-12-01. The squat-mocking origin clip mimics another gym-goer, so don't copy that framing.
 ---
 
 ## Notes
 
+- **Re-verification (2026-12-01T03:42Z).** The stage stays `peaking`. Virlo's scan shows creator count still rising week over week. The Roblox spinoff [huss-huss-huss](huss-huss-huss.md) (2026-11-13) carries the same joke to a new audience. A makeviral.ai page credits a 2026-11-05 clip by @greenwalksss as an origin, which conflicts with KYM's 2025-12-14 date. I kept KYM's. A search summary said Virlo called the trend fading on 2026-11-29, but the page itself says "it's peaking", so I used the page.
+- **Confidence raised to high (2026-12-01).** KYM, the dated TikTok post, BrainrotHub, Trendhaus, and Virlo agree, and Virlo is recent. Virlo is an aggregator that doesn't cite KYM, so treat it as weak.
+- **Research method (2026-12-01).** The `last30days` wrapper ran but returned no evidence (Reddit 403, YouTube sign-in wall). The Bluesky API returned 403. I didn't recheck risks beyond KYM and web search results.
 - **Re-verification (2026-11-02T22:16Z).** The stage stays `peaking`, with lower certainty. Both KYM entries are unchanged since 2026-10-21, and their newest dated example is from 2026-10-20. Trendhaus logged the trend on 2026-10-27 without metrics, and KYM posted a TikTok explainer around 2026-10-27 (dated from its video ID). I found no dated examples after 2026-10-24, no "overdone" posts, and no Reddit threads. Burger businesses posting it (2026-10-18 and 2026-10-20) are an early brand-use signal. The trend may be moving toward `saturated`, but I don't have the evidence to call it.
 - **Confidence lowered to medium (2026-11-02).** Four independent dated sources agree (KYM, the TikTok post, BrainrotHub, and Trendhaus), but none was published within three days of this check, so rule 2 no longer applies. Trendhaus doesn't cite KYM. It's an aggregator, so treat it as weak.
 - **No reference still.** The KYM cover image (`https://i.kym-cdn.com/entries/icons/facebook/000/057/655/wtopcover.jpg`) shows three clips. Each one shows a private person or part of one, including a blurred hand behind the caption in the cleanest panel. I couldn't crop the person out without losing the caption, so I deleted the still. Take a caption-only frame from the burger-wrapping video, https://www.tiktok.com/@ryu_da_sigma/video/7698167502018333965, and crop out the hands.

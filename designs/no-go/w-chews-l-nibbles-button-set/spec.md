@@ -3,12 +3,12 @@ slug: w-chews-l-nibbles-button-set
 name: W Chews / L Nibbles Sticker Set
 status: pitch
 created: 2026-11-02T22:30:00Z
-updated: 2026-11-02T23:00:00Z
+updated: 2026-12-01T04:30:00Z
 source_brief:
   path: trends/w-chews-l-nibbles.md
-  stage: emerging
+  stage: saturated
   confidence: medium
-  last_verified: 2026-11-02T22:28:00Z
+  last_verified: 2026-12-01T03:42:00Z
 product:
   type: sticker
   placement: full face, two 3 x 3 in kiss-cut stickers sold as a set
@@ -45,8 +45,9 @@ open_risks:
     eSearch before an EU launch. The USPTO result comes from a third-party
     mirror and isn't legal clearance.
   - >-
-    The brief rates it emerging, under ten days old. The slang may not spread
-    past ages 13 to 25.
+    The brief now rates it saturated, with no new dated variation after
+    2026-11-10. The pitch rests on the slang outlasting the meme, which the
+    brief suggests but doesn't prove.
   - >-
     The brief's visual_signature is marked unverified. The traits match the
     brief's still, which I viewed.
@@ -80,12 +81,17 @@ the pair reads as opposites at a glance.
 **Buyer.** Students and food posters aged 13 to 25 who use W and L slang and
 decorate laptops, bottles, and lunch boxes. A low-cost add-on to the mug.
 
-**Timing.** The brief rates it emerging, re-verified 2026-11-02. Stickers
-list fast while the slang is new.
+**Timing.** The brief now rates it saturated, re-verified 2026-12-01. It
+notes the slang can outlast the meme on text designs. Stickers are cheap to
+list and to drop.
 
 2026-11-02: Changed two buttons to two kiss-cut stickers, same art and
 casing, per marketing's REVISE: buttons scored 1 on margin. Updated risk.ip
 for the brief's USPTO result.
+
+2026-12-01: The brief moved from emerging to saturated. Updated the brief
+fields, the timing, and the trend risk. The art, caption, and copy are
+unchanged.
 
 ## Design notes
 

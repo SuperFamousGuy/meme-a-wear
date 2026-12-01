@@ -3,12 +3,12 @@ slug: w-chews-l-nibbles-mug
 name: W Chews / L Nibbles Rating Mug
 status: pitch
 created: 2026-11-02T22:30:00Z
-updated: 2026-11-02T22:30:00Z
+updated: 2026-12-01T04:30:00Z
 source_brief:
   path: trends/w-chews-l-nibbles.md
-  stage: emerging
+  stage: saturated
   confidence: medium
-  last_verified: 2026-11-02T22:16:00Z
+  last_verified: 2026-12-01T03:42:00Z
 product:
   type: mug
   placement: two panels, one on each side of the handle, 11 oz wrap
@@ -19,8 +19,9 @@ mockups: []
 fonts: []
 risk_addressed:
   ip: >-
-    The brief found no rights claim on the phrase in KYM and web search, but
-    didn't search trademark registries. The design uses only the two short
+    The brief's 2026-11-02 check found no US federal filing for "W CHEWS" or
+    "L NIBBLES" (Trademarkia mirror, 0 results each, none in apparel). EUIPO
+    is unknown. The design uses only the two short
     slang phrases and original food icons. No frame from any post, and no
     photo of the meal in the still.
   likeness: >-
@@ -41,11 +42,13 @@ open_risks:
     keeps the meme's casing, "W chews" and "L nibbles", in Archivo Black. The
     user must approve this exception.
   - >-
-    The brief didn't search trademark registries for either phrase. Check
-    before a large print run.
+    EUIPO is unsearched for both phrases. The brief says to search EUIPO
+    eSearch before an EU launch. The USPTO result comes from a third-party
+    mirror and isn't legal clearance.
   - >-
-    The brief rates it emerging, under ten days old. The slang may not spread
-    past ages 13 to 25.
+    The brief now rates it saturated, with no new dated variation after
+    2026-11-10. The pitch rests on the slang outlasting the meme, which the
+    brief suggests but doesn't prove. Prefer print-on-demand.
   - >-
     The brief's visual_signature is marked unverified. The traits match the
     brief's still, which I viewed.
@@ -75,8 +78,13 @@ traits describe: a capital W or L, the rest lowercase. Flat vector, no photo.
 **Buyer.** Ages 13 to 25 who already rate things W or L, and food posters. A
 gift for the friend who reviews every meal out loud.
 
-**Timing.** The brief rates it emerging on three platforms, with KYM coverage
-starting 2026-11-02. A text-led mug can list before the trend peaks.
+**Timing.** The brief now rates it saturated: it peaked by 2026-11-05 and
+went commercial by 2026-11-10. The brief notes the slang can outlast the
+meme on text designs, and a mug sells as slang, not as a trend.
+
+2026-12-01: The brief moved from emerging to saturated. Updated the brief
+fields, the timing, and the trend risk. Updated risk.ip with the brief's
+USPTO result. The art, caption, and copy are unchanged.
 
 ## Design notes
 
