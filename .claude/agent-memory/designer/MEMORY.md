@@ -1,1 +1,2 @@
-- [Meme text vs brand](project_meme_text_vs_brand.md) — serif/sentence-case captions and ginger fur conflict with brand; user decision pending
+- [Meme text vs brand](project_meme_text_vs_brand.md) — serif/sentence-case captions, ginger fur, and red (nose, apples) conflict with brand; user decision pending
+- [Sticker cut](feedback_sticker_cut.md) — pitch stickers as 3x3 kiss-cut; die-cut failed marketing's margin check

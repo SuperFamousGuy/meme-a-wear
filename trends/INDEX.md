@@ -4,7 +4,6 @@ Sorted by `last_verified`, newest first. Read a brief before you design from it.
 
 | Slug | Name | Stage | Confidence | Overall risk | Last verified |
 |---|---|---|---|---|---|
-| [w-chews-l-nibbles](w-chews-l-nibbles.md) | W Chews / L Nibbles | emerging | medium | caution | 2026-11-02T22:28:00Z |
-| [snow-leopard-paws-at-you](snow-leopard-paws-at-you.md) | Snow Leopard Paws at You (Snowmei) | peaking | medium | caution | 2026-11-02T22:16:00Z |
-| [scientists-reveal-the-hi](scientists-reveal-the-hi.md) | Scientists Reveal the Hi | peaking | medium | caution | 2026-11-02T22:16:00Z |
-| [while-theyre-out-partying](while-theyre-out-partying.md) | While They're Out Partying (BTW) | peaking | medium | caution | 2026-11-02T22:16:00Z |
+| [rudolph-system-reindeer](rudolph-system-reindeer.md) | Rudolph "System Reindeer" / What If It Wasn't Foggy That Night? | revived | medium | caution | 2026-12-08T02:53:00Z |
+| [jason-with-two-apples](jason-with-two-apples.md) | Jason With Two Apples (#2apples) | peaking | medium | caution | 2026-12-08T02:53:00Z |
+| [i-hate-chess](i-hate-chess.md) | I Hate Chess | emerging | medium | caution | 2026-12-08T02:53:00Z |
