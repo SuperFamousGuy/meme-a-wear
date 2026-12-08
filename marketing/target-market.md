@@ -1,10 +1,10 @@
 # Target market
 
 This profile describes who buys meme-a-wear products. It draws on the
-`audience`, `platforms`, and `tone` fields of the four current briefs in
-`trends/`, and on the eleven viability reports in `marketing/viability/`. It
-also keeps claims from nine briefs that the meme-expert moved to
-`trends/stale/`, and from 23 reports now in `marketing/stale/viability/`.
+`audience`, `platforms`, and `tone` fields of the three current briefs in
+`trends/`, and on the eight viability reports in `marketing/viability/`. It
+also keeps claims from thirteen briefs that the meme-expert moved to
+`trends/stale/`, and from 32 reports now in `marketing/stale/viability/`.
 Stale sources are marked `(stale)`. They aren't `dead` or `do-not-use`, so
 their claims stay. The store has no sales data yet, so every claim is a
 research estimate.
@@ -12,71 +12,75 @@ research estimate.
 Confidence: `low` means one source, `medium` means two that agree, and `high`
 means three or more that agree. `contested` means sources conflict.
 
-Three current briefs record `last_verified` 2026-11-02T22:16:00Z, so they
-become stale after 2026-11-05T22:16:00Z. w-chews-l-nibbles records
-2026-11-02T22:28:00Z and becomes stale after 2026-11-05T22:28:00Z. The meme-expert moved
-a-haunted-house-but to `trends/stale/` on 2026-11-02. Its two reports are
-still in `marketing/viability/`.
+All three current briefs record `last_verified` 2026-12-08T02:53:00Z, so they
+become stale after 2026-12-11T02:53:00Z. The two haunted-house reports in
+`marketing/viability/` rest on a brief in `trends/stale/`.
 
 ## Claims across trends
 
 ### Age
 
 - **The core buyer is 16 to 25.** Every brief's age range covers 16 to 25.
-  - sources: snow-leopard-paws-at-you (15–30), w-chews-l-nibbles (13–25),
-    scientists-reveal-the-hi (13–30), while-theyre-out-partying (13–25);
-    stale: a-haunted-house-but, black-cat-clapping,
-    randy-marsh-vs-whats-up-brah, tra-la-la-spongebob,
-    fat-talking-tom-and-angela, biddy-blas-scrib-doon,
+  - sources: rudolph-system-reindeer (16–40), jason-with-two-apples (16–35),
+    i-hate-chess (15–35); stale: snow-leopard-paws-at-you,
+    w-chews-l-nibbles, scientists-reveal-the-hi, while-theyre-out-partying,
+    a-haunted-house-but, black-cat-clapping, randy-marsh-vs-whats-up-brah,
+    tra-la-la-spongebob, fat-talking-tom-and-angela, biddy-blas-scrib-doon,
     ai-rumpelstiltskin-tip-toein, youre-blatantly-just-not-me-nan,
     losercore-playlist
   - confidence: high
 - **The upper age bound is contested.**
-  - Side A, tops out at 25 to 30: snow-leopard-paws-at-you,
-    w-chews-l-nibbles, scientists-reveal-the-hi, while-theyre-out-partying;
-    stale: tra-la-la-spongebob, fat-talking-tom-and-angela,
-    losercore-playlist, black-cat-clapping.
-  - Side B, reaches 35 to 40: stale: a-haunted-house-but,
+  - Side A, tops out at 25 to 30: stale: snow-leopard-paws-at-you,
+    w-chews-l-nibbles, scientists-reveal-the-hi, while-theyre-out-partying,
+    tra-la-la-spongebob, fat-talking-tom-and-angela, losercore-playlist,
+    black-cat-clapping.
+  - Side B, reaches 35 to 40: rudolph-system-reindeer,
+    jason-with-two-apples, i-hate-chess; stale: a-haunted-house-but,
     randy-marsh-vs-whats-up-brah, ai-rumpelstiltskin-tip-toein,
     biddy-blas-scrib-doon, youre-blatantly-just-not-me-nan.
   - confidence: contested. The split follows the trend. Every current brief
-    now sits on Side A, so plan current products for buyers 30 and under.
+    now sits on Side B, so plan current products for buyers up to 35.
 - **Part of the audience is under 16, and may not buy on Etsy directly.**
   Products for these trends may depend on parents or gift buyers. Higher
-  prices, such as a $36.99 hoodie, hit this group hardest.
-  - sources: snow-leopard-paws-at-you (15+), w-chews-l-nibbles (13+),
-    scientists-reveal-the-hi (13+), while-theyre-out-partying (13+),
-    viability/out-partying-controller-hoodie,
-    viability/snow-leopard-hop-on-hoodie; stale: tra-la-la-spongebob,
+  prices, such as a $36.99 hoodie, hit this group hardest. The three current
+  briefs start at 15 or 16, so this matters less now.
+  - sources: i-hate-chess (15+); stale: snow-leopard-paws-at-you (15+),
+    w-chews-l-nibbles (13+), scientists-reveal-the-hi (13+),
+    while-theyre-out-partying (13+), viability/out-partying-controller-hoodie,
+    viability/snow-leopard-hop-on-hoodie, tra-la-la-spongebob,
     black-cat-clapping, randy-marsh-vs-whats-up-brah,
     fat-talking-tom-and-angela, viability/tra-la-la-blob-tee
   - confidence: high
 
 ### Platforms
 
-- **TikTok is the main platform.** All four current briefs and all nine
-  stale briefs list it.
-  - sources: snow-leopard-paws-at-you, w-chews-l-nibbles,
-    scientists-reveal-the-hi, while-theyre-out-partying; stale: all nine
+- **TikTok is the main platform.** All sixteen briefs list it.
+  - sources: rudolph-system-reindeer, jason-with-two-apples, i-hate-chess;
+    stale: all thirteen
   - confidence: high
 - **Instagram (Reels) reaches the audience.**
-  - sources: snow-leopard-paws-at-you, w-chews-l-nibbles,
-    scientists-reveal-the-hi, while-theyre-out-partying; stale:
+  - sources: rudolph-system-reindeer, jason-with-two-apples, i-hate-chess;
+    stale: snow-leopard-paws-at-you, w-chews-l-nibbles,
+    scientists-reveal-the-hi, while-theyre-out-partying,
     a-haunted-house-but, black-cat-clapping, randy-marsh-vs-whats-up-brah,
     biddy-blas-scrib-doon, ai-rumpelstiltskin-tip-toein,
     youre-blatantly-just-not-me-nan
   - confidence: high
 - **X carries many of these memes.**
-  - sources: snow-leopard-paws-at-you, w-chews-l-nibbles; stale:
-    a-haunted-house-but, black-cat-clapping, tra-la-la-spongebob,
-    fat-talking-tom-and-angela, biddy-blas-scrib-doon,
-    ai-rumpelstiltskin-tip-toein, youre-blatantly-just-not-me-nan,
-    losercore-playlist
+  - sources: rudolph-system-reindeer, jason-with-two-apples; stale:
+    snow-leopard-paws-at-you, w-chews-l-nibbles, a-haunted-house-but,
+    black-cat-clapping, tra-la-la-spongebob, fat-talking-tom-and-angela,
+    biddy-blas-scrib-doon, ai-rumpelstiltskin-tip-toein,
+    youre-blatantly-just-not-me-nan, losercore-playlist
   - confidence: high
 - **Reddit carries cat memes.**
-  - sources: scientists-reveal-the-hi, snow-leopard-paws-at-you; stale:
+  - sources: stale: scientists-reveal-the-hi, snow-leopard-paws-at-you,
     fat-talking-tom-and-angela
   - confidence: high
+- **Bluesky carries some gamer memes.** meme-a-wear doesn't use it as a
+  launch channel.
+  - sources: jason-with-two-apples
+  - confidence: low
 - **YouTube carries some trends.** meme-a-wear doesn't use it as a launch
   channel.
   - sources: stale: randy-marsh-vs-whats-up-brah, tra-la-la-spongebob,
@@ -84,7 +88,7 @@ still in `marketing/viability/`.
   - confidence: high
 - **No brief puts the audience on Pinterest.** Pinterest suits desk and mug
   posts in some reports, but no brief gives audience evidence for it.
-  - sources: all thirteen briefs (absence); stale:
+  - sources: all sixteen briefs (absence); stale:
     viability/whats-up-monday-mug, viability/tip-toein-inbox-mug,
     viability/chubby-cat-hibernating-hoodie (suggest Pinterest as a product
     fit)
@@ -96,51 +100,70 @@ still in `marketing/viability/`.
   - confidence: high
 - **Caption, text, and still-image formats let the store make its own
   posts.** These memes need no creator footage or audio.
-  - sources: viability/out-partying-controller-hoodie,
-    viability/w-chews-l-nibbles-mug, viability/snow-leopard-hop-on-hoodie;
-    stale: viability/haunted-house-reply-all-tee,
-    viability/haunted-house-group-project-sticker
+  - sources: viability/two-apples-bear-tee, viability/i-hate-chess-rated-tee,
+    viability/i-hate-chess-one-more-game-mug,
+    viability/system-reindeer-jersey-tee,
+    viability/haunted-house-reply-all-tee,
+    viability/haunted-house-group-project-sticker; stale:
+    viability/out-partying-controller-hoodie, viability/w-chews-l-nibbles-mug,
+    viability/snow-leopard-hop-on-hoodie
   - confidence: high
 
 ### Tone
 
 - **The humor is ironic or deadpan, not earnest.**
-  - sources: scientists-reveal-the-hi (deadpan), while-theyre-out-partying
-    (ironic self-mockery), w-chews-l-nibbles (ironic); stale:
-    black-cat-clapping, randy-marsh-vs-whats-up-brah,
-    ai-rumpelstiltskin-tip-toein, youre-blatantly-just-not-me-nan
+  - sources: rudolph-system-reindeer (deadpan mock-serious); stale:
+    scientists-reveal-the-hi (deadpan), while-theyre-out-partying (ironic
+    self-mockery), w-chews-l-nibbles (ironic), black-cat-clapping,
+    randy-marsh-vs-whats-up-brah, ai-rumpelstiltskin-tip-toein,
+    youre-blatantly-just-not-me-nan
   - confidence: high
 - **Self-deprecating and relatable-complaint humor lands.**
-  - sources: while-theyre-out-partying; stale: a-haunted-house-but,
-    losercore-playlist, fat-talking-tom-and-angela
+  - sources: i-hate-chess (burned-out love for a hobby); stale:
+    while-theyre-out-partying, a-haunted-house-but, losercore-playlist,
+    fat-talking-tom-and-angela
   - confidence: high
 - **Absurd and surreal humor lands.**
-  - sources: stale: black-cat-clapping, randy-marsh-vs-whats-up-brah,
-    tra-la-la-spongebob
+  - sources: jason-with-two-apples (absurd); stale: black-cat-clapping,
+    randy-marsh-vs-whats-up-brah, tra-la-la-spongebob
   - confidence: high
 - **Loud, goofy bravado lands.**
   - sources: stale: randy-marsh-vs-whats-up-brah, biddy-blas-scrib-doon
   - confidence: medium
-- **Wholesome or cute animal humor lands.**
-  - sources: scientists-reveal-the-hi (wholesome), snow-leopard-paws-at-you
-    (cute, clingy, mock-needy)
-  - confidence: medium
+- **Wholesome or cute humor lands.**
+  - sources: jason-with-two-apples (wholesome); stale:
+    scientists-reveal-the-hi (wholesome), snow-leopard-paws-at-you (cute,
+    clingy, mock-needy)
+  - confidence: high
 
 ### Interest segments
 
 - **Gamers are a recurring core segment.**
-  - sources: snow-leopard-paws-at-you (gamer core), while-theyre-out-partying
-    (gamer crossover); stale: randy-marsh-vs-whats-up-brah,
-    biddy-blas-scrib-doon
+  - sources: jason-with-two-apples (GTA VI players), i-hate-chess (online
+    gamers); stale: snow-leopard-paws-at-you (gamer core),
+    while-theyre-out-partying (gamer crossover),
+    randy-marsh-vs-whats-up-brah, biddy-blas-scrib-doon
   - confidence: high
 - **Cat-meme fans are a recurring segment.**
-  - sources: snow-leopard-paws-at-you, scientists-reveal-the-hi; stale:
+  - sources: stale: snow-leopard-paws-at-you, scientists-reveal-the-hi,
     black-cat-clapping, fat-talking-tom-and-angela
   - confidence: high
 - **Food posters and fast-food fans or workers buy food jokes.**
-  - sources: w-chews-l-nibbles, while-theyre-out-partying,
+  - sources: stale: w-chews-l-nibbles, while-theyre-out-partying,
     viability/out-partying-crochet-mug
   - confidence: medium. Two briefs agree; the report relies on one of them.
+- **Sports fans buy sports-debate jokes.**
+  - sources: rudolph-system-reindeer, viability/system-reindeer-jersey-tee
+  - confidence: low. The report relies on the brief.
+- **Chess and online-board-game players are a segment.** chess.com and
+  Lichess players joke about their own low ratings.
+  - sources: i-hate-chess, viability/i-hate-chess-rated-tee,
+    viability/i-hate-chess-one-more-game-mug
+  - confidence: low. The reports rely on the brief.
+- **Ironic-gift shoppers buy holiday meme items.**
+  - sources: rudolph-system-reindeer, viability/but-it-was-foggy-mug,
+    viability/i-hate-chess-one-more-game-mug
+  - confidence: low. One brief names this group; the reports judge it.
 
 ### Product types
 
@@ -148,60 +171,76 @@ No brief records merch-buying evidence. These claims come from viability
 judgments, not sales.
 
 - **They buy t-shirts.**
-  - sources: viability/scientists-reveal-the-hi-tee,
+  - sources: viability/two-apples-bear-tee, viability/i-hate-chess-rated-tee,
+    viability/system-reindeer-jersey-tee,
     viability/haunted-house-reply-all-tee; stale:
+    viability/scientists-reveal-the-hi-tee,
     viability/losercore-table-for-one-tee,
     viability/whats-up-brah-alarm-clock-tee, viability/tra-la-la-blob-tee,
     viability/chubby-cat-couple-tee, viability/scrib-doon-tee
   - confidence: high
-- **They buy laptop and notebook stickers.**
-  - sources: viability/snow-leopard-paws-at-you-sticker,
+- **They buy laptop, notebook, and console stickers.**
+  - sources: viability/two-apples-sticker,
+    viability/haunted-house-group-project-sticker; stale:
+    viability/snow-leopard-paws-at-you-sticker,
     viability/scientists-reveal-the-hi-sticker,
-    viability/haunted-house-group-project-sticker,
-    viability/w-chews-l-nibbles-button-set (now a two-sticker set); stale:
+    viability/w-chews-l-nibbles-button-set (now a two-sticker set),
     viability/losercore-sad-songs-sticker, viability/whats-up-brah-sticker,
     viability/clapping-cat-great-choice-sticker, viability/scrib-doon-sticker
   - confidence: high
+- **Single die-cut stickers don't clear a margin at an impulse price.**
+  Printify die-cuts cost $2.80 to $3.78, and Etsy singles sell for $2.50 to
+  $5. Kiss-cuts at about $1.21 to $1.39 do clear about $1 at $3.99 plus
+  shipping.
+  - sources: viability/two-apples-sticker
+  - confidence: low
 - **They buy hoodies, especially cozy or gamer themes in autumn.**
-  - sources: viability/out-partying-controller-hoodie,
-    viability/snow-leopard-hop-on-hoodie; stale:
+  - sources: stale: viability/out-partying-controller-hoodie,
+    viability/snow-leopard-hop-on-hoodie,
     viability/clapping-cat-one-more-episode-hoodie,
     viability/chubby-cat-hibernating-hoodie
   - confidence: high
 - **Mug buying is contested.**
-  - For: viability/scientists-reveal-the-coffee-mug and
-    viability/w-chews-l-nibbles-mug (both briefs name a mug in
-    remix_guidance); stale: viability/not-me-nan-wolf-mug,
+  - For: viability/i-hate-chess-one-more-game-mug (morning-blitz habit and
+    partner gift), viability/but-it-was-foggy-mug (stocking stuffer); stale:
+    viability/scientists-reveal-the-coffee-mug,
+    viability/w-chews-l-nibbles-mug, viability/not-me-nan-wolf-mug,
     viability/chubby-cat-couple-mug, viability/scrib-doon-mug.
-  - Against: viability/scientists-reveal-the-coffee-mug,
-    viability/out-partying-crochet-mug, and viability/w-chews-l-nibbles-mug
-    (all note mugs are weaker for buyers under 30 and lean on gift buyers);
-    stale: viability/tra-la-la-7am-mug, viability/losercore-my-date-mug.
+  - Against: viability/i-hate-chess-one-more-game-mug and
+    viability/but-it-was-foggy-mug (both lean on gift buyers); stale:
+    viability/scientists-reveal-the-coffee-mug,
+    viability/out-partying-crochet-mug, viability/w-chews-l-nibbles-mug,
+    viability/tra-la-la-7am-mug, viability/losercore-my-date-mug.
   - Unknown: stale: viability/whats-up-monday-mug,
     viability/tip-toein-inbox-mug.
   - confidence: contested. Mugs look stronger for older segments and as
     gifts.
 - **No evidence shows they buy pinback buttons.** Button cost and shipping
   at Printify are also unconfirmed.
-  - sources: viability/w-chews-l-nibbles-button-set, version of
+  - sources: stale: viability/w-chews-l-nibbles-button-set, version of
     2026-11-02T22:25Z. The 22:30Z re-score replaced buttons with stickers
     and no longer judges buttons.
   - confidence: low
-- **Hobby-specific designs sell when the buyer has the hobby.** Gamers and
-  fast-food workers are the documented skill segments. The brief found no
-  crafter use as of 2026-10-26, so the crochet idea was replaced.
-  - sources: while-theyre-out-partying, viability/out-partying-controller-hoodie,
+- **Hobby-specific designs sell when the buyer has the hobby.** Gamers,
+  chess players, and fast-food workers are the documented skill segments.
+  A stale brief found no crafter use as of 2026-10-26.
+  - sources: i-hate-chess, viability/i-hate-chess-rated-tee; stale:
+    while-theyre-out-partying, viability/out-partying-controller-hoodie,
     viability/out-partying-crochet-mug
-  - confidence: low. All three rest on one brief.
+  - confidence: medium. Two briefs agree.
 - **Seasonal formats lose their buyers after the date.** A Halloween
-  product needed to ship before 2026-10-31.
-  - sources: stale: a-haunted-house-but, viability/haunted-house-reply-all-tee,
-    viability/haunted-house-group-project-sticker
-  - confidence: low. All three rest on one brief.
-- **Matching couple items sell to couples.**
-  - sources: stale: fat-talking-tom-and-angela, viability/chubby-cat-couple-tee,
+  product needed to ship before 2026-10-31. A Christmas product needs to
+  ship before about 2026-12-25, and Printify needs 4 to 15 business days.
+  - sources: rudolph-system-reindeer, viability/system-reindeer-jersey-tee,
+    viability/but-it-was-foggy-mug, viability/haunted-house-reply-all-tee,
+    viability/haunted-house-group-project-sticker; stale:
+    a-haunted-house-but
+  - confidence: medium. Two briefs agree.
+- **Matching couple or family sets sell to pairs.**
+  - sources: rudolph-system-reindeer (two sides as a matching family set);
+    stale: fat-talking-tom-and-angela, viability/chubby-cat-couple-tee,
     viability/chubby-cat-couple-mug
-  - confidence: low. All three rest on one brief.
+  - confidence: medium. Two briefs agree.
 - **Dog owners buy pet products.**
   - sources: stale: youre-blatantly-just-not-me-nan,
     viability/not-me-nan-dog-bandana
@@ -209,68 +248,72 @@ judgments, not sales.
 
 ## Segments by trend
 
-### Snow Leopard Paws at You
+### Rudolph "System Reindeer"
 
-- Ages 15–30 on X, Instagram, and TikTok, also Reddit. A strong gamer core
-  (raid and match invites) plus cat-meme fans. Cute, clingy, mock-needy humor.
-  - sources: snow-leopard-paws-at-you
+- Sports fans ages 16 to 40 on TikTok, Instagram Reels, and X, plus ironic
+  Christmas gift shoppers. Mock-serious sports-debate humor.
+  - sources: rudolph-system-reindeer
   - confidence: low
-- Shares the caption plus a short request, usually a game invite. A gamer
-  request on a hoodie joins that pattern; the bare caption on a sticker
-  reaches non-gamers too.
-  - sources: snow-leopard-paws-at-you, viability/snow-leopard-hop-on-hoodie,
-    viability/snow-leopard-paws-at-you-sticker
+- The debate has two sides, critic and defender, which suit a pair of
+  products. The window closes at about 2026-12-25 and returns each
+  December.
+  - sources: rudolph-system-reindeer, viability/system-reindeer-jersey-tee,
+    viability/but-it-was-foggy-mug
   - confidence: low. The reports rely on the same brief.
 
-### W Chews / L Nibbles
+### Jason With Two Apples
 
-- Ages 13–25 on TikTok, Instagram Reels, and X who already use W and L slang.
-  Food posters and fast-food fans. Ironic "new lingo" humor.
-  - sources: w-chews-l-nibbles
+- Gamers ages 16 to 35, mainly GTA VI players, on TikTok, X, Instagram, and
+  Bluesky. Wholesome, absurd humor.
+  - sources: jason-with-two-apples
   - confidence: low
-- Shares food photos and eating clips with a verdict. The store can film its
-  own rating clips without the reality-TV star the brief warns about.
-  - sources: w-chews-l-nibbles, viability/w-chews-l-nibbles-mug,
-    viability/w-chews-l-nibbles-button-set
-  - confidence: low. The reports rely on the same brief.
-- A two-sided verdict is the product hook. A mug carries both sides; a
-  two-sticker set lets the buyer place each verdict.
-  - sources: w-chews-l-nibbles (remix_guidance), viability/w-chews-l-nibbles-mug,
-    viability/w-chews-l-nibbles-button-set
+- Fans read two red apples and the hashtag as the meme with no character
+  drawn. A non-game figure in the weighing pose also reads.
+  - sources: jason-with-two-apples, viability/two-apples-bear-tee,
+    viability/two-apples-sticker
   - confidence: low. The reports rely on the same brief.
 
-### Scientists Reveal the Hi
+### I Hate Chess
 
-- Broad, ages 13–30, on Instagram Reels and TikTok, plus cat-meme fans on
-  Reddit. Deadpan, wholesome humor.
-  - sources: scientists-reveal-the-hi
+- Chess and online-game players ages 15 to 35 on TikTok and Instagram
+  Reels, especially chess.com and Lichess players. Self-deprecating,
+  burned-out love for a hobby.
+  - sources: i-hate-chess
   - confidence: low
-- Shares one-word recaptions of the headline. A product word swap, such as
-  "coffee" on a mug, joins that pattern.
-  - sources: scientists-reveal-the-hi, viability/scientists-reveal-the-coffee-mug
-  - confidence: low. The report relies on the same brief.
-
-### While They're Out Partying
-
-- Ages 13–25 on TikTok and Instagram Reels, with a strong gamer and gym
-  crossover. Ironic self-mockery about useless skills.
-  - sources: while-theyre-out-partying
-  - confidence: low
-- Fast-food workers post the burger-wrapping version, the trend's biggest
-  clip. They and their friends are the likeliest mug and gift buyers.
-  - sources: while-theyre-out-partying, viability/out-partying-crochet-mug
-  - confidence: low. The report relies on the same brief.
-- No crochet, knitting, or other craft use of the meme was found.
-  - sources: while-theyre-out-partying (craft check, 2026-10-26)
-  - confidence: low
-- Shares self-filmed clips of a niche skill under the caption.
-  - sources: while-theyre-out-partying, viability/out-partying-controller-hoodie
-  - confidence: low. The report relies on the same brief.
+- Shares the quote over the poster's own low rating or rank. A product
+  carries the quote and a number, or a habit line, with no photo.
+  - sources: i-hate-chess, viability/i-hate-chess-rated-tee,
+    viability/i-hate-chess-one-more-game-mug
+  - confidence: low. The reports rely on the same brief.
 
 ### Segments from stale briefs
 
 These briefs are in `trends/stale/`. Treat their stages as unconfirmed.
 
+- **Snow Leopard Paws at You.** Ages 15–30 on X, Instagram, TikTok, and
+  Reddit. Gamer core plus cat-meme fans. Cute, clingy, mock-needy humor.
+  Shares the caption plus a short request, usually a game invite.
+  - sources: snow-leopard-paws-at-you, viability/snow-leopard-hop-on-hoodie,
+    viability/snow-leopard-paws-at-you-sticker
+  - confidence: low. The reports rely on the same brief.
+- **W Chews / L Nibbles.** Ages 13–25 on TikTok, Instagram Reels, and X who
+  use W and L slang. Food posters. A two-sided verdict is the product hook.
+  - sources: w-chews-l-nibbles, viability/w-chews-l-nibbles-mug,
+    viability/w-chews-l-nibbles-button-set
+  - confidence: low. The reports rely on the same brief.
+- **Scientists Reveal the Hi.** Ages 13–30 on Instagram Reels and TikTok,
+  plus cat-meme fans on Reddit. Deadpan, wholesome humor. Shares one-word
+  recaptions.
+  - sources: scientists-reveal-the-hi,
+    viability/scientists-reveal-the-coffee-mug
+  - confidence: low. The report relies on the same brief.
+- **While They're Out Partying.** Ages 13–25 on TikTok and Instagram Reels,
+  with gamer and gym crossover. Fast-food workers post the biggest clip. No
+  craft use found as of 2026-10-26. Shares self-filmed niche-skill clips.
+  - sources: while-theyre-out-partying,
+    viability/out-partying-controller-hoodie,
+    viability/out-partying-crochet-mug
+  - confidence: low. The reports rely on the same brief.
 - **A Haunted House But.** Ages 16–35 on TikTok, Instagram, and X. Relatable
   complaint humor framed as horror. Students and office workers recognize the
   petty versions.
@@ -353,5 +396,24 @@ These briefs are in `trends/stale/`. Treat their stages as unconfirmed.
   report. Added a `low` W Chews claim that the two-sided verdict is the
   product hook. Updated the stale date. Removed no claim.
 - 2026-11-02 (23:10Z): Wrote marketing pages for the five GO pitches. No
+  brief or report changed since the last update, so no claim changed.
+  Removed no claim.
+- 2026-12-08 (03:05Z): Added three current briefs (rudolph-system-reindeer,
+  jason-with-two-apples, i-hate-chess) and six viability reports. Marked
+  snow-leopard-paws-at-you, w-chews-l-nibbles, scientists-reveal-the-hi, and
+  while-theyre-out-partying stale after their move to `trends/stale/`, and
+  their nine reports stale after their move to `marketing/stale/`. Kept
+  their claims, because none is `dead` or `do-not-use`. All three new briefs
+  sit on Side B of the upper-age claim, so the planning note now says up to
+  35. Raised wholesome humor to `high`. Raised hobby-specific designs,
+  seasonal formats, and matching sets to `medium`. Added `low` claims for
+  Bluesky, sports fans, chess players, ironic-gift shoppers, and die-cut
+  sticker margin. Added segments for the three new trends, and condensed
+  the four newly stale ones. Removed no claim.
+- 2026-12-08 (02:58Z, real UTC): Re-scored two-apples-sticker after the
+  designer changed it to a kiss-cut. Updated the kiss-cut cost in the
+  sticker margin claim. The brief didn't change, so no other claim changed.
+  Removed no claim.
+- 2026-12-08 (03:10Z): Wrote marketing pages for the four GO pitches. No
   brief or report changed since the last update, so no claim changed.
   Removed no claim.

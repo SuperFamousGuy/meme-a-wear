@@ -30,6 +30,10 @@ Collected 2026-10-18. All figures come from third-party sources. Confirm them in
 
 - Re-check 2026-11-02 (WebSearch summaries): Gildan 18500 $19.95-22.50 Free size M; mug 11 oz $6.45-8.25 Free; 3x3 kiss-cut $1.20-1.27; die-cut $2.80 (4x4) to from $3.78, so die-cut stickers at $4.99 + shipping clear under $1. Printify Premium reportedly rose to $39/mo. Still no Printify 2.25 in button price or shipping; Teelaunch 2.25 in pins ship $4.50-12.90 first item. Etsy fees unchanged.
 - Later 2026-11-02 check: 2026 guides put the Printify 11 oz mug at $4.69-6.45 Free / $3.50-5.16 Premium; the catalog shows "from $5.75". A two-sticker kiss-cut set at $5.99 + $3.99 shipping nets about $1.05-1.69, a workable replacement for button pairs.
+- Re-check 2026-12-08 (WebSearch): Printify catalog B+C 3001 from $11.29 Free / $9.04 Premium, ship $4.65 (podvector). 11 oz mug from $5.75 (Taylor) to $8.64 Free. Die-cut from $3.78 (listingview). Printify $0.40 US holiday surcharge 2026-10-15 to 2027-01-17. Etsy tee range $18-28, single sticker $2.50-5 (insightagent.app). Fees unchanged. Printify 2026 Christmas cutoffs not found. Real UTC was ~3 h behind the designer's spec timestamps.
+- Later 2026-12-08: kiss-cut from $1.21/piece (printify.com), $1.27 (ecommerce-platforms 2026); a kiss-cut at $3.99 + $3.99 ship nets ~$0.99-1.17. timeapi.io said 02:58Z while the prior run stamped 03:05Z.
+
+- Printify 2026 US Christmas cutoff still not found (2026-12-08). Podvector says last season's US Priority cutoff moved from Dec 15 to Dec 12 mid-December; Printify posts dates in its Holiday Hub. timeapi.io returned 502 on 2026-12-08.
 
 Access: etsy.com search, etsy.com/legal/fees, redbubble.com, and teepublic.com return 403 to WebFetch. Amazon search returns 503. The Printify product pages load without prices (JS). Use WebSearch summaries and state the gap.
 
