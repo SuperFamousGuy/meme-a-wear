@@ -27,14 +27,26 @@ sources:
     platform: knowyourmeme
     published: 2026-10-28
     accessed: 2026-11-02T22:15:00Z
+  - url: https://sg.news.yahoo.com/does-w-chews-l-nibbles-214500544.html
+    platform: knowyourmeme
+    published: 2026-11-05
+    accessed: 2026-12-21T21:31:00Z
+  - url: https://trendhaus.ai/tiktok-trends/w-chews
+    platform: web
+    published: unknown
+    accessed: 2026-12-21T21:34:00Z
+  - url: https://husshuss.wtf/meme/w-chews
+    platform: web
+    published: 2026-11-26
+    accessed: 2026-12-21T21:34:00Z
 references:
   - path: trends/refs/w-chews-l-nibbles.jpg
     source_url: https://i.kym-cdn.com/photos/images/original/003/340/184/b61.jpg
     shows: An X post screenshot with the caption "Is this W chews or L nibbles" above a photo of a bowl of glazed, sesame-topped chicken over rice.
 platforms: [x, instagram, tiktok]
 lifecycle:
-  stage: emerging
-  confidence: medium
+  stage: dead
+  confidence: low
   history:
     - stage: emerging
       date: 2026-10-25
@@ -42,7 +54,13 @@ lifecycle:
     - stage: emerging
       date: 2026-11-02
       evidence: Rechecked at 22:28 UTC. The KYM entry is still a submission under research, with no new spread data. Web search found no news explainers yet. TikTok search pages now show a "W Chews Emote" tag, where people copy a hand gesture while eating.
-last_verified: 2026-11-02T22:28:00Z
+    - stage: peaking
+      date: 2026-11-05
+      evidence: Recorded afterward, on 2026-12-21. Overtime's Mini Producer video (2026-11-03) reached 5.3 million views, and the wchews hashtag reached 50.3 million (Trendhaus). KYM published a "What does it mean" explainer on 2026-11-05, which Yahoo republished.
+    - stage: dead
+      date: 2026-12-21
+      evidence: I found no dated new use after early November. Trendhaus's latest coverage is from 2026-11-05, and the phrase is absent from the December lists I read from Virlo, SocialBee, and New Engen. This is an absence of evidence, not a measured drop.
+last_verified: 2026-12-21T21:34:00Z
 audience: Ages 13–25 on TikTok, Instagram Reels, and X who already use W and L slang. Food posters and fast-food fans.
 tone: Ironic. People use the phrases sincerely and to mock "new lingo" at the same time.
 remix_guidance:
@@ -62,6 +80,8 @@ risk:
 ---
 
 ## Notes
+
+- **Re-verification (2026-12-21T21:34Z).** The stage moves from `emerging` to `dead`, with `low` confidence. Sources conflict: HussHuss still called it "Accelerating" on 2026-11-26, but its newest dated evidence is from 2026-11-05. The slang may survive in everyday use, which I can't measure. The risk fields still rest on the 2026-11-02 check, and the EU trademark search is still open.
 
 - **Two related KYM entries.** KYM has `w-chews` (origin tweet) and `w-chews-l-nibbles` (full entry, still marked as under research). Both are one publisher.
 - **Confidence is medium.** Two independent dated sources agree: KYM (2026-11-02, recent) and the @jbexte X post. I couldn't open X directly (HTTP 402). Search results show the post text, and KYM confirms its date. The Mini Producer KYM entry is the same publisher as the main entry.

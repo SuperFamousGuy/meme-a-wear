@@ -1,0 +1,21 @@
+{
+  "intent": "breaking_news",
+  "freshness_mode": "strict_recent",
+  "cluster_mode": "story",
+  "subqueries": [
+    {
+      "label": "primary",
+      "search_query": "about to lose my tempura",
+      "ranking_query": "What are people posting about the about to lose my tempura shrimp cat GIF?",
+      "sources": ["reddit", "youtube", "tiktok", "instagram"],
+      "weight": 1.0
+    },
+    {
+      "label": "cat",
+      "search_query": "tempura cat gif meme",
+      "ranking_query": "Who made the flaming shrimp tempura cat GIF and how is it spreading?",
+      "sources": ["reddit", "youtube", "tiktok", "instagram"],
+      "weight": 0.7
+    }
+  ]
+}

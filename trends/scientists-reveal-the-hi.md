@@ -33,13 +33,21 @@ sources:
     platform: knowyourmeme
     published: 2026-11-02
     accessed: 2026-11-02T22:13:00Z
+  - url: https://viralmeme.ai/meme/scientists-reveal-the-hi
+    platform: web
+    published: 2026-11-23
+    accessed: 2026-12-21T21:33:00Z
+  - url: https://knowyourmeme.com/editorials/meme-review/meme-of-the-year-the-top-20-memes-of-2026
+    platform: knowyourmeme
+    published: 2026-12-18
+    accessed: 2026-12-21T21:31:00Z
 references:
   - path: trends/refs/scientists-reveal-the-hi.jpg
     source_url: https://i.kym-cdn.com/entries/icons/original/000/057/623/srth.jpg
     shows: The orange cat staring head-on with huge black pupils, with "Scientists reveal the" in white serif and the white "Hi" box at the bottom right.
 platforms: [reddit, instagram, tiktok]
 lifecycle:
-  stage: peaking
+  stage: dead
   confidence: medium
   history:
     - stage: emerging
@@ -48,7 +56,10 @@ lifecycle:
     - stage: peaking
       date: 2026-10-15
       evidence: Instagram recaptions spread in October ("bye" edit 2026-10-12, over 35,000 likes in three days; seal-face edit 2026-10-14). KYM added an entry on 2026-10-15, Pop Creep ran an explainer on 2026-10-18, and the KYM weekly roundup covered it on 2026-10-23. Seen on Reddit, Instagram, and TikTok.
-last_verified: 2026-11-02T22:16:00Z
+    - stage: dead
+      date: 2026-12-21
+      evidence: ViralMeme labels the meme "Faded". It peaked on that site's board on 2026-10-19, last appeared on 2026-11-12, and is absent from the 2026-12-03 board. The December coverage I found is retrospective, such as Know Your Meme's year-end lists.
+last_verified: 2026-12-21T21:34:00Z
 audience: Broad. Mostly ages 13–30 on Instagram Reels and TikTok, plus cat-meme fans on Reddit.
 tone: Deadpan and wholesome. The humor comes from the gap between a science headline and "Hi".
 remix_guidance:
@@ -67,6 +78,8 @@ risk:
 ---
 
 ## Notes
+
+- **Re-verification (2026-12-21T21:34Z).** The stage moves from `peaking` to `dead`, with `medium` confidence. KYM users still ranked it the top cat meme of 2026, so it may sell as a nostalgic cat design, but it isn't a current trend. ViralMeme identifies the source photo as a Getty image that BBC Newsround used, so Getty or its photographer likely holds the rights. The advice not to trace the photo still applies. KYM returned HTTP 403, so I read its list only through search excerpts. The coded-meaning and harassment fields still rest on the 2026-11-02 check.
 
 - **Re-verification (2026-11-02T22:16Z).** The stage stays `peaking`. KYM's October 2026 Meme of the Month results (2026-11-02) put it second with about 13% of the vote. The KYM entry hasn't changed since 2026-10-19, and I found no dated spread after 2026-10-14, no brand use, and no "overdone" posts. Search now returns several explainer and template sites (BrainrotHub, mendoi-apps, meme.com, YouTube explainers), but they cite or restate KYM, so they don't add independent sources. Confidence stays `medium`: KYM and Pop Creep are the two independent sources, and the recent poll is KYM's. Volume may be past its high point, so recheck before a large print run.
 - **Origin is confused.** KYM dates a dog version ("Scientists reveal the secret") to Instagram user cheemsitz on 2025-07-16. It also lists an orange-cat edit on r/Wunkus dated 2025-07-05, which is earlier than the dog version. The "Hi" edit dates to 2026-05-28 on Reddit. `origin.date` uses the "Hi" edit, because that is the sellable meme. I couldn't confirm its post URL, so `first_seen_url` is `unknown`.

@@ -35,10 +35,18 @@ sources:
     platform: web
     published: 2026-10-27
     accessed: 2026-11-02T22:14:00Z
+  - url: https://virlo.ai/trends/while-theyre-out-partying-btw
+    platform: web
+    published: 2026-12-21
+    accessed: 2026-12-21T21:31:00Z
+  - url: https://growthcurve.co/huss-huss-huss-in-this-town-meme
+    platform: web
+    published: 2026-12-09
+    accessed: 2026-12-21T21:32:00Z
 references: []
 platforms: [tiktok, instagram]
 lifecycle:
-  stage: peaking
+  stage: dead
   confidence: medium
   history:
     - stage: emerging
@@ -47,7 +55,10 @@ lifecycle:
     - stage: peaking
       date: 2026-10-18
       evidence: A Roblox version (2026-10-13) passed 8.5 million views in a week, and @ryu_da_sigma's burger-wrapping video (2026-10-18) passed 35 million views in three days. An Instagram Reels copy followed on 2026-10-20. KYM added an entry on 2026-10-21 and published a "What is" explainer on 2026-10-23, which Yahoo republished.
-last_verified: 2026-11-02T22:16:00Z
+    - stage: dead
+      date: 2026-12-21
+      evidence: Virlo archived the trend and counted only 3 creators in each of the last two weeks. Its successor, "Huss Huss Huss" (2026-11-13), took over the "everyone is out partying" joke.
+last_verified: 2026-12-21T21:34:00Z
 audience: Ages 13–25 on TikTok and Instagram Reels, with a strong gamer and gym crossover. Fast-food workers also post it (burger wrapping). No crochet, knitting, or other craft versions found as of 2026-10-26 (see notes).
 tone: Ironic self-mockery. Mock pride in a skill nobody needs.
 remix_guidance:
@@ -66,6 +77,8 @@ risk:
 ---
 
 ## Notes
+
+- **Re-verification (2026-12-21T21:34Z).** The stage moves from `peaking` to `dead`. Confidence is `medium`: Virlo's count is current, and Growthcurve supports the shift to "Huss Huss Huss" but doesn't state that this caption died. The idea survives in that successor, which Growthcurve says wore out after about three weeks at the top. The successor uses a Roblox character and one creator's audio, so don't move these designs to it. The risk fields still rest on the 2026-11-02 check.
 
 - **Re-verification (2026-11-02T22:16Z).** The stage stays `peaking`, with lower certainty. Both KYM entries are unchanged since 2026-10-21, and their newest dated example is from 2026-10-20. Trendhaus logged the trend on 2026-10-27 without metrics, and KYM posted a TikTok explainer around 2026-10-27 (dated from its video ID). I found no dated examples after 2026-10-24, no "overdone" posts, and no Reddit threads. Burger businesses posting it (2026-10-18 and 2026-10-20) are an early brand-use signal. The trend may be moving toward `saturated`, but I don't have the evidence to call it.
 - **Confidence lowered to medium (2026-11-02).** Four independent dated sources agree (KYM, the TikTok post, BrainrotHub, and Trendhaus), but none was published within three days of this check, so rule 2 no longer applies. Trendhaus doesn't cite KYM. It's an aggregator, so treat it as weak.
