@@ -1,0 +1,21 @@
+{
+  "intent": "breaking_news",
+  "freshness_mode": "strict_recent",
+  "cluster_mode": "story",
+  "subqueries": [
+    {
+      "label": "primary",
+      "search_query": "pleccative numbers",
+      "ranking_query": "What are people posting about the pleccative numbers meme, the invented third type of number?",
+      "sources": ["reddit", "youtube", "tiktok", "instagram"],
+      "weight": 1.0
+    },
+    {
+      "label": "third-option",
+      "search_query": "pord sicnorp third option meme",
+      "ranking_query": "What are people posting about pord, sicnorp, and other invented third options?",
+      "sources": ["reddit", "youtube", "tiktok", "instagram"],
+      "weight": 0.7
+    }
+  ]
+}

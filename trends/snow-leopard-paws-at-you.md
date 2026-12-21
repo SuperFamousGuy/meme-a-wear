@@ -30,13 +30,21 @@ sources:
     platform: x
     published: 2026-10-27
     accessed: 2026-11-02T22:14:00Z
+  - url: https://memestand.com/meme/snow-leopard-paws-at-you/
+    platform: web
+    published: 2026-11-07
+    accessed: 2026-12-21T21:33:00Z
+  - url: https://knowyourmeme.com/editorials/meme-review/meme-of-the-year-the-top-20-memes-of-2026
+    platform: knowyourmeme
+    published: 2026-12-18
+    accessed: 2026-12-21T21:33:00Z
 references:
   - path: trends/refs/snow-leopard-paws-at-you.jpg
     source_url: https://i.kym-cdn.com/photos/images/original/003/338/839/76d.jpg
     shows: The edited snow leopard sitting up head-on, with huge round dark eyes and one paw pushed toward the camera, against a blurred grey-blue background.
 platforms: [x, instagram, tiktok, reddit]
 lifecycle:
-  stage: peaking
+  stage: saturated
   confidence: medium
   history:
     - stage: emerging
@@ -45,7 +53,10 @@ lifecycle:
     - stage: peaking
       date: 2026-10-28
       evidence: Two X posts on 2026-10-27 passed 1.4 million and 914,000 views in a day. The Epic Games Store X account posted "*paws at you* hop online" on 2026-10-28. X ran a trending summary on 2026-10-27, KYM added an entry on 2026-10-29, and KYM published a "What is" explainer on 2026-10-30, which Yahoo republished. Seen on X, Instagram, TikTok, and Reddit.
-last_verified: 2026-11-02T22:16:00Z
+    - stage: saturated
+      date: 2026-12-21
+      evidence: MemeStand marks the meme "Fading", with its newest evidence from 2026-11-10. Many near-identical shirts and hoodies are on Amazon, listed from late October to early December. Know Your Meme's 2026-12-18 top-20 list for the year includes it, which is retrospective coverage. I found no fresh variations from December.
+last_verified: 2026-12-21T21:34:00Z
 audience: Ages 15–30 on X, Instagram, and TikTok, with a strong gamer core (Deadlock, Monster Hunter, MMO raid invites) and cat-meme fans.
 tone: Cute, clingy, and mock-needy. The humor comes from a big wild cat acting like a pet that wants attention.
 remix_guidance:
@@ -66,6 +77,8 @@ risk:
 ---
 
 ## Notes
+
+- **Re-verification (2026-12-21T21:34Z).** The stage moves from `peaking` to `saturated`. Confidence stays `medium`: MemeStand and KYM are the two publishers, and MemeStand's evidence is old. KYM returned HTTP 403, so I read its year-end list only through search excerpts. Existing designs now compete with many Amazon listings. Trademarkia returned 0 results for "PAWS AT YOU" on 2026-12-21. The other risk fields still rest on the 2026-11-02 check.
 
 - **Name.** Fans also call it "Snowmei", from snow leopard plus Mei Mei Cat.
 - **Origin details conflict.** KYM credits the big eyes to an AI edit with Mei Mei Cat's face. One search result summary said the cat may be edited from a Pallas's cat. The still I viewed shows a snow leopard. `origin.date` uses the 2026-10-23 combined edit, which is the sellable meme. The base photo dates to 2024-05-25.
