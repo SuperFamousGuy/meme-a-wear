@@ -1,82 +1,83 @@
 # Target market
 
 This profile describes who buys meme-a-wear products. It draws on the
-`audience`, `platforms`, and `tone` fields of the four current briefs in
-`trends/`, and on the eleven viability reports in `marketing/viability/`. It
-also keeps claims from nine briefs that the meme-expert moved to
-`trends/stale/`, and from 23 reports now in `marketing/stale/viability/`.
-Stale sources are marked `(stale)`. They aren't `dead` or `do-not-use`, so
-their claims stay. The store has no sales data yet, so every claim is a
-research estimate.
+`audience`, `platforms`, and `tone` fields of the five current briefs in
+`trends/`, and on the twelve viability reports in `marketing/viability/`. It
+also keeps claims from twelve briefs that the meme-expert moved to
+`trends/stale/`, and from 30 reports now in `marketing/stale/viability/`.
+Sources listed after `stale:` are in those folders. They aren't `dead` or
+`do-not-use`, so their claims stay. The store has no sales data yet, so every
+claim is a research estimate.
 
 Confidence: `low` means one source, `medium` means two that agree, and `high`
 means three or more that agree. `contested` means sources conflict.
 
-Three current briefs record `last_verified` 2026-11-02T22:16:00Z, so they
-become stale after 2026-11-05T22:16:00Z. w-chews-l-nibbles records
-2026-11-02T22:28:00Z and becomes stale after 2026-11-05T22:28:00Z. The meme-expert moved
-a-haunted-house-but to `trends/stale/` on 2026-11-02. Its two reports are
-still in `marketing/viability/`.
+Four current briefs record `last_verified` 2026-12-28T23:20:00Z, so they
+become stale after 2026-12-31T23:20:00Z. erosion-bird-2027 was checked again
+at 23:34Z, so it becomes stale 14 minutes later. while-theyre-out-partying is
+now `saturated`. The two haunted-house reports are still in
+`marketing/viability/`, although their brief is stale.
 
 ## Claims across trends
 
 ### Age
 
-- **The core buyer is 16 to 25.** Every brief's age range covers 16 to 25.
-  - sources: snow-leopard-paws-at-you (15–30), w-chews-l-nibbles (13–25),
-    scientists-reveal-the-hi (13–30), while-theyre-out-partying (13–25);
-    stale: a-haunted-house-but, black-cat-clapping,
-    randy-marsh-vs-whats-up-brah, tra-la-la-spongebob,
-    fat-talking-tom-and-angela, biddy-blas-scrib-doon,
-    ai-rumpelstiltskin-tip-toein, youre-blatantly-just-not-me-nan,
-    losercore-playlist
+- **The core buyer is 18 to 25.** Every brief's age range covers 18 to 25.
+  All but about-to-lose-my-tempura (18+) also cover 16 and 17.
+  - sources: about-to-lose-my-tempura (18–40), me-no-fat-me-fluffy (16–40),
+    new-year-same-me (16–40), erosion-bird-2027 (13–28),
+    while-theyre-out-partying (13–25); stale: all twelve
   - confidence: high
 - **The upper age bound is contested.**
-  - Side A, tops out at 25 to 30: snow-leopard-paws-at-you,
-    w-chews-l-nibbles, scientists-reveal-the-hi, while-theyre-out-partying;
-    stale: tra-la-la-spongebob, fat-talking-tom-and-angela,
-    losercore-playlist, black-cat-clapping.
-  - Side B, reaches 35 to 40: stale: a-haunted-house-but,
+  - Side A, tops out at 25 to 30: erosion-bird-2027,
+    while-theyre-out-partying; stale: snow-leopard-paws-at-you,
+    w-chews-l-nibbles, scientists-reveal-the-hi, tra-la-la-spongebob,
+    fat-talking-tom-and-angela, losercore-playlist, black-cat-clapping.
+  - Side B, reaches 35 to 40: about-to-lose-my-tempura, me-no-fat-me-fluffy,
+    new-year-same-me; stale: a-haunted-house-but,
     randy-marsh-vs-whats-up-brah, ai-rumpelstiltskin-tip-toein,
     biddy-blas-scrib-doon, youre-blatantly-just-not-me-nan.
-  - confidence: contested. The split follows the trend. Every current brief
-    now sits on Side A, so plan current products for buyers 30 and under.
+  - confidence: contested. The split follows the trend. The three current
+    briefs about cats all sit on Side B, so plan those products for buyers up
+    to 40.
 - **Part of the audience is under 16, and may not buy on Etsy directly.**
   Products for these trends may depend on parents or gift buyers. Higher
   prices, such as a $36.99 hoodie, hit this group hardest.
-  - sources: snow-leopard-paws-at-you (15+), w-chews-l-nibbles (13+),
-    scientists-reveal-the-hi (13+), while-theyre-out-partying (13+),
-    viability/out-partying-controller-hoodie,
-    viability/snow-leopard-hop-on-hoodie; stale: tra-la-la-spongebob,
-    black-cat-clapping, randy-marsh-vs-whats-up-brah,
-    fat-talking-tom-and-angela, viability/tra-la-la-blob-tee
+  - sources: erosion-bird-2027 (13+), while-theyre-out-partying (13+),
+    viability/still-dont-get-it-bird-tee,
+    viability/out-partying-controller-hoodie; stale:
+    snow-leopard-paws-at-you (15+), w-chews-l-nibbles (13+),
+    scientists-reveal-the-hi (13+), tra-la-la-spongebob, black-cat-clapping,
+    randy-marsh-vs-whats-up-brah, fat-talking-tom-and-angela,
+    viability/snow-leopard-hop-on-hoodie, viability/tra-la-la-blob-tee
   - confidence: high
 
 ### Platforms
 
-- **TikTok is the main platform.** All four current briefs and all nine
-  stale briefs list it.
-  - sources: snow-leopard-paws-at-you, w-chews-l-nibbles,
-    scientists-reveal-the-hi, while-theyre-out-partying; stale: all nine
+- **TikTok is the main platform.** All five current briefs and all twelve
+  stale briefs list it. about-to-lose-my-tempura is mostly on X.
+  - sources: about-to-lose-my-tempura, me-no-fat-me-fluffy,
+    new-year-same-me, erosion-bird-2027, while-theyre-out-partying; stale:
+    all twelve
   - confidence: high
 - **Instagram (Reels) reaches the audience.**
-  - sources: snow-leopard-paws-at-you, w-chews-l-nibbles,
-    scientists-reveal-the-hi, while-theyre-out-partying; stale:
-    a-haunted-house-but, black-cat-clapping, randy-marsh-vs-whats-up-brah,
-    biddy-blas-scrib-doon, ai-rumpelstiltskin-tip-toein,
-    youre-blatantly-just-not-me-nan
+  - sources: about-to-lose-my-tempura, new-year-same-me,
+    while-theyre-out-partying; stale: snow-leopard-paws-at-you,
+    w-chews-l-nibbles, scientists-reveal-the-hi, a-haunted-house-but,
+    black-cat-clapping, randy-marsh-vs-whats-up-brah, biddy-blas-scrib-doon,
+    ai-rumpelstiltskin-tip-toein, youre-blatantly-just-not-me-nan
   - confidence: high
 - **X carries many of these memes.**
-  - sources: snow-leopard-paws-at-you, w-chews-l-nibbles; stale:
-    a-haunted-house-but, black-cat-clapping, tra-la-la-spongebob,
-    fat-talking-tom-and-angela, biddy-blas-scrib-doon,
+  - sources: about-to-lose-my-tempura; stale: snow-leopard-paws-at-you,
+    w-chews-l-nibbles, a-haunted-house-but, black-cat-clapping,
+    tra-la-la-spongebob, fat-talking-tom-and-angela, biddy-blas-scrib-doon,
     ai-rumpelstiltskin-tip-toein, youre-blatantly-just-not-me-nan,
     losercore-playlist
   - confidence: high
 - **Reddit carries cat memes.**
-  - sources: scientists-reveal-the-hi, snow-leopard-paws-at-you; stale:
+  - sources: stale: scientists-reveal-the-hi, snow-leopard-paws-at-you,
     fat-talking-tom-and-angela
-  - confidence: high
+  - confidence: high. No current brief repeats it.
 - **YouTube carries some trends.** meme-a-wear doesn't use it as a launch
   channel.
   - sources: stale: randy-marsh-vs-whats-up-brah, tra-la-la-spongebob,
@@ -84,63 +85,82 @@ still in `marketing/viability/`.
   - confidence: high
 - **No brief puts the audience on Pinterest.** Pinterest suits desk and mug
   posts in some reports, but no brief gives audience evidence for it.
-  - sources: all thirteen briefs (absence); stale:
+  - sources: all seventeen briefs (absence); stale:
     viability/whats-up-monday-mug, viability/tip-toein-inbox-mug,
     viability/chubby-cat-hibernating-hoodie (suggest Pinterest as a product
     fit)
   - confidence: high that the briefs show no Pinterest audience
 - **Audio-led memes limit posts.** A business account can't reuse the
   original audio, so posts must work without it.
-  - sources: stale: viability/tra-la-la-blob-tee, viability/not-me-nan-tee,
+  - sources: me-no-fat-me-fluffy (creator's original sound),
+    viability/all-fur-cat-mug, viability/all-fur-cat-sticker; stale:
+    viability/tra-la-la-blob-tee, viability/not-me-nan-tee,
     viability/tip-toein-imp-tee, viability/scrib-doon-tee
   - confidence: high
 - **Caption, text, and still-image formats let the store make its own
   posts.** These memes need no creator footage or audio.
-  - sources: viability/out-partying-controller-hoodie,
-    viability/w-chews-l-nibbles-mug, viability/snow-leopard-hop-on-hoodie;
-    stale: viability/haunted-house-reply-all-tee,
-    viability/haunted-house-group-project-sticker
+  - sources: viability/lose-my-tempura-tee,
+    viability/still-dont-get-it-bird-tee,
+    viability/same-me-couch-cat-hoodie,
+    viability/out-partying-controller-hoodie,
+    viability/haunted-house-reply-all-tee,
+    viability/haunted-house-group-project-sticker; stale:
+    viability/w-chews-l-nibbles-mug, viability/snow-leopard-hop-on-hoodie
   - confidence: high
 
 ### Tone
 
 - **The humor is ironic or deadpan, not earnest.**
-  - sources: scientists-reveal-the-hi (deadpan), while-theyre-out-partying
-    (ironic self-mockery), w-chews-l-nibbles (ironic); stale:
-    black-cat-clapping, randy-marsh-vs-whats-up-brah,
-    ai-rumpelstiltskin-tip-toein, youre-blatantly-just-not-me-nan
+  - sources: erosion-bird-2027 (deadpan, eerie), while-theyre-out-partying
+    (ironic self-mockery); stale: scientists-reveal-the-hi (deadpan),
+    w-chews-l-nibbles (ironic), black-cat-clapping,
+    randy-marsh-vs-whats-up-brah, ai-rumpelstiltskin-tip-toein,
+    youre-blatantly-just-not-me-nan
   - confidence: high
 - **Self-deprecating and relatable-complaint humor lands.**
-  - sources: while-theyre-out-partying; stale: a-haunted-house-but,
-    losercore-playlist, fat-talking-tom-and-angela
+  - sources: new-year-same-me (cozy, lazy), while-theyre-out-partying; stale:
+    a-haunted-house-but, losercore-playlist, fat-talking-tom-and-angela
   - confidence: high
 - **Absurd and surreal humor lands.**
-  - sources: stale: black-cat-clapping, randy-marsh-vs-whats-up-brah,
-    tra-la-la-spongebob
+  - sources: erosion-bird-2027; stale: black-cat-clapping,
+    randy-marsh-vs-whats-up-brah, tra-la-la-spongebob
   - confidence: high
+- **Theatrical mock offense or harmless rage lands.**
+  - sources: about-to-lose-my-tempura (harmless rage), me-no-fat-me-fluffy
+    (affectionate mock offense)
+  - confidence: medium
 - **Loud, goofy bravado lands.**
   - sources: stale: randy-marsh-vs-whats-up-brah, biddy-blas-scrib-doon
   - confidence: medium
 - **Wholesome or cute animal humor lands.**
-  - sources: scientists-reveal-the-hi (wholesome), snow-leopard-paws-at-you
-    (cute, clingy, mock-needy)
-  - confidence: medium
+  - sources: me-no-fat-me-fluffy (affectionate); stale:
+    scientists-reveal-the-hi (wholesome), snow-leopard-paws-at-you (cute,
+    clingy, mock-needy)
+  - confidence: high
 
 ### Interest segments
 
+- **Cat-meme fans and cat owners are the most common segment.**
+  - sources: about-to-lose-my-tempura, me-no-fat-me-fluffy (cat owners
+    first), new-year-same-me (cat owners); stale: snow-leopard-paws-at-you,
+    scientists-reveal-the-hi, black-cat-clapping, fat-talking-tom-and-angela
+  - confidence: high
 - **Gamers are a recurring core segment.**
-  - sources: snow-leopard-paws-at-you (gamer core), while-theyre-out-partying
-    (gamer crossover); stale: randy-marsh-vs-whats-up-brah,
+  - sources: while-theyre-out-partying (gamer crossover); stale:
+    snow-leopard-paws-at-you (gamer core), randy-marsh-vs-whats-up-brah,
     biddy-blas-scrib-doon
   - confidence: high
-- **Cat-meme fans are a recurring segment.**
-  - sources: snow-leopard-paws-at-you, scientists-reveal-the-hi; stale:
-    black-cat-clapping, fat-talking-tom-and-angela
+- **Food posters, food-pun fans, and food workers buy food jokes.**
+  - sources: about-to-lose-my-tempura (food-pun and sushi fans; kitchen and
+    restaurant-staff angles), while-theyre-out-partying,
+    viability/out-partying-crochet-mug; stale: w-chews-l-nibbles
   - confidence: high
-- **Food posters and fast-food fans or workers buy food jokes.**
-  - sources: w-chews-l-nibbles, while-theyre-out-partying,
-    viability/out-partying-crochet-mug
-  - confidence: medium. Two briefs agree; the report relies on one of them.
+- **Homebodies who skip resolutions are a January segment.**
+  - sources: new-year-same-me
+  - confidence: low
+- **Cryptid and weirdcore fans like unexplained creatures.**
+  - sources: erosion-bird-2027
+  - confidence: low
 
 ### Product types
 
@@ -148,42 +168,54 @@ No brief records merch-buying evidence. These claims come from viability
 judgments, not sales.
 
 - **They buy t-shirts.**
-  - sources: viability/scientists-reveal-the-hi-tee,
+  - sources: viability/lose-my-tempura-tee,
+    viability/still-dont-get-it-bird-tee,
     viability/haunted-house-reply-all-tee; stale:
+    viability/scientists-reveal-the-hi-tee,
     viability/losercore-table-for-one-tee,
     viability/whats-up-brah-alarm-clock-tee, viability/tra-la-la-blob-tee,
     viability/chubby-cat-couple-tee, viability/scrib-doon-tee
-  - confidence: high
+  - confidence: high. Other sellers already offer shirts for both the tempura
+    and bird memes.
 - **They buy laptop and notebook stickers.**
-  - sources: viability/snow-leopard-paws-at-you-sticker,
+  - sources: viability/all-fur-cat-sticker,
+    viability/still-dont-get-it-bird-sticker,
+    viability/haunted-house-group-project-sticker; stale:
+    viability/snow-leopard-paws-at-you-sticker,
     viability/scientists-reveal-the-hi-sticker,
-    viability/haunted-house-group-project-sticker,
-    viability/w-chews-l-nibbles-button-set (now a two-sticker set); stale:
+    viability/w-chews-l-nibbles-button-set (a two-sticker set),
     viability/losercore-sad-songs-sticker, viability/whats-up-brah-sticker,
     viability/clapping-cat-great-choice-sticker, viability/scrib-doon-sticker
   - confidence: high
-- **They buy hoodies, especially cozy or gamer themes in autumn.**
-  - sources: viability/out-partying-controller-hoodie,
-    viability/snow-leopard-hop-on-hoodie; stale:
+- **They buy hoodies, especially cozy or gamer themes in cold months.**
+  - sources: viability/same-me-couch-cat-hoodie,
+    viability/out-partying-controller-hoodie; stale:
+    viability/snow-leopard-hop-on-hoodie,
     viability/clapping-cat-one-more-episode-hoodie,
     viability/chubby-cat-hibernating-hoodie
   - confidence: high
 - **Mug buying is contested.**
-  - For: viability/scientists-reveal-the-coffee-mug and
-    viability/w-chews-l-nibbles-mug (both briefs name a mug in
-    remix_guidance); stale: viability/not-me-nan-wolf-mug,
+  - For: viability/same-me-couch-cat-mug (the brief names a mug wrap in
+    remix_guidance) and viability/all-fur-cat-mug (cat owners up to 40);
+    stale: viability/scientists-reveal-the-coffee-mug,
+    viability/w-chews-l-nibbles-mug, viability/not-me-nan-wolf-mug,
     viability/chubby-cat-couple-mug, viability/scrib-doon-mug.
-  - Against: viability/scientists-reveal-the-coffee-mug,
-    viability/out-partying-crochet-mug, and viability/w-chews-l-nibbles-mug
-    (all note mugs are weaker for buyers under 30 and lean on gift buyers);
-    stale: viability/tra-la-la-7am-mug, viability/losercore-my-date-mug.
+  - Against: viability/out-partying-crochet-mug; stale:
+    viability/scientists-reveal-the-coffee-mug and
+    viability/w-chews-l-nibbles-mug (all three note mugs are weaker for buyers
+    under 30 and lean on gift buyers), viability/tra-la-la-7am-mug,
+    viability/losercore-my-date-mug.
   - Unknown: stale: viability/whats-up-monday-mug,
     viability/tip-toein-inbox-mug.
   - confidence: contested. Mugs look stronger for older segments and as
     gifts.
+- **No evidence shows they buy fridge magnets.** Printify's 3 in base cost
+  and shipping are also unconfirmed.
+  - sources: viability/lose-my-tempura-magnet
+  - confidence: low
 - **No evidence shows they buy pinback buttons.** Button cost and shipping
   at Printify are also unconfirmed.
-  - sources: viability/w-chews-l-nibbles-button-set, version of
+  - sources: stale: viability/w-chews-l-nibbles-button-set, version of
     2026-11-02T22:25Z. The 22:30Z re-score replaced buttons with stickers
     and no longer judges buttons.
   - confidence: low
@@ -193,64 +225,71 @@ judgments, not sales.
   - sources: while-theyre-out-partying, viability/out-partying-controller-hoodie,
     viability/out-partying-crochet-mug
   - confidence: low. All three rest on one brief.
-- **Seasonal formats lose their buyers after the date.** A Halloween
-  product needed to ship before 2026-10-31.
-  - sources: stale: a-haunted-house-but, viability/haunted-house-reply-all-tee,
-    viability/haunted-house-group-project-sticker
-  - confidence: low. All three rest on one brief.
+- **Seasonal formats lose their buyers after the date.** A product must ship
+  before the date, which takes about three weeks of lead time.
+  - sources: new-year-same-me (falls in the first week of January),
+    viability/same-me-couch-cat-mug, viability/same-me-couch-cat-hoodie,
+    viability/haunted-house-reply-all-tee,
+    viability/haunted-house-group-project-sticker; stale: a-haunted-house-but
+  - confidence: medium. Two briefs agree; the reports rely on them.
 - **Matching couple items sell to couples.**
   - sources: stale: fat-talking-tom-and-angela, viability/chubby-cat-couple-tee,
     viability/chubby-cat-couple-mug
   - confidence: low. All three rest on one brief.
-- **Dog owners buy pet products.**
-  - sources: stale: youre-blatantly-just-not-me-nan,
+- **Pet owners buy pet products.**
+  - sources: me-no-fat-me-fluffy (pet products and matching owner-and-pet
+    items); stale: youre-blatantly-just-not-me-nan (dog owners),
     viability/not-me-nan-dog-bandana
-  - confidence: low. The report relies on the same brief.
+  - confidence: medium. Two briefs agree; the report relies on one of them.
 
 ## Segments by trend
 
-### Snow Leopard Paws at You
+### About to Lose My Tempura
 
-- Ages 15–30 on X, Instagram, and TikTok, also Reddit. A strong gamer core
-  (raid and match invites) plus cat-meme fans. Cute, clingy, mock-needy humor.
-  - sources: snow-leopard-paws-at-you
+- Broad, mostly ages 18–40 on X, plus cat-meme, food-pun, and anime or sushi
+  fans. Theatrical, harmless rage.
+  - sources: about-to-lose-my-tempura
   - confidence: low
-- Shares the caption plus a short request, usually a game invite. A gamer
-  request on a hoodie joins that pattern; the bare caption on a sticker
-  reaches non-gamers too.
-  - sources: snow-leopard-paws-at-you, viability/snow-leopard-hop-on-hoodie,
-    viability/snow-leopard-paws-at-you-sticker
-  - confidence: low. The reports rely on the same brief.
-
-### W Chews / L Nibbles
-
-- Ages 13–25 on TikTok, Instagram Reels, and X who already use W and L slang.
-  Food posters and fast-food fans. Ironic "new lingo" humor.
-  - sources: w-chews-l-nibbles
-  - confidence: low
-- Shares food photos and eating clips with a verdict. The store can film its
-  own rating clips without the reality-TV star the brief warns about.
-  - sources: w-chews-l-nibbles, viability/w-chews-l-nibbles-mug,
-    viability/w-chews-l-nibbles-button-set
-  - confidence: low. The reports rely on the same brief.
-- A two-sided verdict is the product hook. A mug carries both sides; a
-  two-sticker set lets the buyer place each verdict.
-  - sources: w-chews-l-nibbles (remix_guidance), viability/w-chews-l-nibbles-mug,
-    viability/w-chews-l-nibbles-button-set
-  - confidence: low. The reports rely on the same brief.
-
-### Scientists Reveal the Hi
-
-- Broad, ages 13–30, on Instagram Reels and TikTok, plus cat-meme fans on
-  Reddit. Deadpan, wholesome humor.
-  - sources: scientists-reveal-the-hi
-  - confidence: low
-- Shares one-word recaptions of the headline. A product word swap, such as
-  "coffee" on a mug, joins that pattern.
-  - sources: scientists-reveal-the-hi, viability/scientists-reveal-the-coffee-mug
+- Shares the GIF as a reaction to a bad day. Kitchen and restaurant staff are
+  the likeliest niche, because "about to lose it" describes a shift.
+  - sources: about-to-lose-my-tempura, viability/lose-my-tempura-tee
   - confidence: low. The report relies on the same brief.
 
+### Me No Fat, Me Fluffy
+
+- Cat owners first, then dog owners, mostly ages 16–40 on TikTok.
+  Affectionate mock offense.
+  - sources: me-no-fat-me-fluffy
+  - confidence: low
+- Shares a still shot of their own round pet with its defense. Products must
+  keep the joke on the pet, never on a person's body.
+  - sources: me-no-fat-me-fluffy, viability/all-fur-cat-sticker,
+    viability/all-fur-cat-mug
+  - confidence: low. The reports rely on the same brief.
+
+### New Year, Same Me (Couch Cat)
+
+- Broad, ages 16–40 on Instagram and TikTok, cat owners, and people who skip
+  resolutions. Cozy, lazy, self-deprecating.
+  - sources: new-year-same-me
+  - confidence: low
+- Buys around New Year only. The phrase already sells on shirts, and it has
+  USPTO filings.
+  - sources: new-year-same-me, viability/same-me-couch-cat-hoodie,
+    viability/same-me-couch-cat-mug
+  - confidence: low. The reports rely on the same brief.
+
+### The 2027 Bird
+
+- Ages 13–28 on TikTok who remember the 2023 joke, plus cryptid and weirdcore
+  fans. Deadpan and eerie. The size of the returning audience is unknown.
+  - sources: erosion-bird-2027, viability/still-dont-get-it-bird-tee,
+    viability/still-dont-get-it-bird-sticker
+  - confidence: low. The brief has low confidence, and the reports rely on it.
+
 ### While They're Out Partying
+
+The brief is now `saturated`, close to `dead`.
 
 - Ages 13–25 on TikTok and Instagram Reels, with a strong gamer and gym
   crossover. Ironic self-mockery about useless skills.
@@ -271,6 +310,26 @@ judgments, not sales.
 
 These briefs are in `trends/stale/`. Treat their stages as unconfirmed.
 
+- **Snow Leopard Paws at You.** Ages 15–30 on X, Instagram, TikTok, and
+  Reddit. A strong gamer core (raid and match invites) plus cat-meme fans.
+  Cute, clingy, mock-needy humor. Shares the caption plus a short request,
+  usually a game invite. The bare caption on a sticker reaches non-gamers too.
+  - sources: snow-leopard-paws-at-you, viability/snow-leopard-hop-on-hoodie,
+    viability/snow-leopard-paws-at-you-sticker
+  - confidence: low. The reports rely on the same brief.
+- **W Chews / L Nibbles.** Ages 13–25 on TikTok, Reels, and X who already use
+  W and L slang. Food posters and fast-food fans. Ironic "new lingo" humor.
+  Shares food photos and eating clips with a verdict. The two-sided verdict is
+  the product hook, on a mug or a two-sticker set. Avoid the reality-TV star
+  the brief warns about.
+  - sources: w-chews-l-nibbles, viability/w-chews-l-nibbles-mug,
+    viability/w-chews-l-nibbles-button-set
+  - confidence: low. The reports rely on the same brief.
+- **Scientists Reveal the Hi.** Broad, ages 13–30, on Instagram Reels and
+  TikTok, plus cat-meme fans on Reddit. Deadpan, wholesome humor. Shares
+  one-word recaptions of the headline, such as "coffee" on a mug.
+  - sources: scientists-reveal-the-hi, viability/scientists-reveal-the-coffee-mug
+  - confidence: low. The report relies on the same brief.
 - **A Haunted House But.** Ages 16–35 on TikTok, Instagram, and X. Relatable
   complaint humor framed as horror. Students and office workers recognize the
   petty versions.
@@ -353,5 +412,22 @@ These briefs are in `trends/stale/`. Treat their stages as unconfirmed.
   report. Added a `low` W Chews claim that the two-sided verdict is the
   product hook. Updated the stale date. Removed no claim.
 - 2026-11-02 (23:10Z): Wrote marketing pages for the five GO pitches. No
+  brief or report changed since the last update, so no claim changed.
+  Removed no claim.
+- 2026-12-28 (23:30Z): Added four current briefs (about-to-lose-my-tempura,
+  me-no-fat-me-fluffy, new-year-same-me, erosion-bird-2027) and eight
+  viability reports. Marked snow-leopard-paws-at-you, w-chews-l-nibbles, and
+  scientists-reveal-the-hi, with their seven reports, as stale after their
+  move, and condensed their segments. Noted that while-theyre-out-partying is
+  `saturated`. Narrowed the core age from 16–25 to 18–25, because the tempura
+  brief starts at 18. Raised wholesome animal humor and food jokes to `high`,
+  and seasonal formats and pet products to `medium`. Widened "dog owners" to
+  "pet owners". Added claims for mock offense (`medium`), and for homebodies,
+  cryptid fans, and magnets (`low`). Removed no claim.
+- 2026-12-28 (23:50Z): Re-scored lose-my-tempura-tee,
+  still-dont-get-it-bird-sticker, and still-dont-get-it-bird-tee. The
+  erosion-bird-2027 recheck didn't change its audience, platforms, or tone.
+  Updated the stale dates. Changed and removed no claim.
+- 2026-12-28 (23:55Z): Wrote marketing pages for the three GO pitches. No
   brief or report changed since the last update, so no claim changed.
   Removed no claim.

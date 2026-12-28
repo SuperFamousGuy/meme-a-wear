@@ -1,4 +1,5 @@
 - [User decisions](user-decisions.md) — 4 clapping-cat designs listed 2026-10-18; no shop or social accounts yet; $0 ad budget
 - [Launch context](project_launch_context.md) — $0 ad budget, no shop or social accounts as of 2026-10-18; What's Up Brah family listed
-- [Comparable prices and source access](reference_comparable_prices.md) — Etsy/Printify prices (tee, mug, sticker, bandana, button, magnet), fees, TikTok sound limits, re-checked 2026-11-02; Etsy, Redbubble, and TeePublic block WebFetch
+- [Comparable prices and source access](reference_comparable_prices.md) — Etsy/Printify prices (tee, mug, sticker, bandana, button, magnet), fees, TikTok sound limits, re-checked 2026-12-28; Etsy, Redbubble, and TeePublic block WebFetch
+- [Etsy AI and photo rules](reference_etsy_ai_photo_rules.md) — Oct 2026: AI mockups can't be the only photo; disclose AI designs; TikTok AI label
 - [Launch status](project_launch_status.md) — 2026-10-18: no Etsy shop, no social accounts, $0 ads; 3 designs listed
