@@ -1,0 +1,21 @@
+{
+  "intent": "breaking_news",
+  "freshness_mode": "strict_recent",
+  "cluster_mode": "story",
+  "subqueries": [
+    {
+      "label": "primary",
+      "search_query": "opium bird 2027",
+      "ranking_query": "What are people posting about the Opium Bird / Erosion Bird meme as 2027 arrives?",
+      "sources": ["reddit", "tiktok", "youtube", "instagram"],
+      "weight": 1.0
+    },
+    {
+      "label": "alias",
+      "search_query": "erosion bird meme 2027",
+      "ranking_query": "Is the 2027 bird meme back in December 2026?",
+      "sources": ["reddit", "tiktok", "youtube"],
+      "weight": 0.7
+    }
+  ]
+}

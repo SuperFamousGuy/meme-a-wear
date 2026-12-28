@@ -35,11 +35,19 @@ sources:
     platform: web
     published: 2026-10-27
     accessed: 2026-11-02T22:14:00Z
+  - url: https://virlo.ai/trends/while-theyre-out-partying-btw
+    platform: web
+    published: 2026-12-28
+    accessed: 2026-12-28T23:17:00Z
+  - url: https://growthcurve.co/huss-huss-huss-in-this-town-meme
+    platform: web
+    published: 2026-12-09
+    accessed: 2026-12-28T23:17:00Z
 references: []
 platforms: [tiktok, instagram]
 lifecycle:
-  stage: peaking
-  confidence: medium
+  stage: saturated
+  confidence: low
   history:
     - stage: emerging
       date: 2026-01-01
@@ -47,7 +55,10 @@ lifecycle:
     - stage: peaking
       date: 2026-10-18
       evidence: A Roblox version (2026-10-13) passed 8.5 million views in a week, and @ryu_da_sigma's burger-wrapping video (2026-10-18) passed 35 million views in three days. An Instagram Reels copy followed on 2026-10-20. KYM added an entry on 2026-10-21 and published a "What is" explainer on 2026-10-23, which Yahoo republished.
-last_verified: 2026-11-02T22:16:00Z
+    - stage: saturated
+      date: 2026-12-28
+      evidence: Virlo counted only 5 creators posting it in the last seven days and 2 the week before, against 1,502 videos and 340.5 million views in total. Its spin-off "huss huss huss" (2026-11-13) drew the brands and sports teams, and Growth Curve reported on 2026-12-09 that the spin-off had largely faded too.
+last_verified: 2026-12-28T23:20:00Z
 audience: Ages 13–25 on TikTok and Instagram Reels, with a strong gamer and gym crossover. Fast-food workers also post it (burger wrapping). No crochet, knitting, or other craft versions found as of 2026-10-26 (see notes).
 tone: Ironic self-mockery. Mock pride in a skill nobody needs.
 remix_guidance:
@@ -67,6 +78,7 @@ risk:
 
 ## Notes
 
+- **Re-verification (2026-12-28T23:20Z).** The stage moves to `saturated`, close to `dead`. Don't start new designs from this brief. Confidence is `low` because the sources conflict: Virlo's page still labels the trend "peaking", but its own weekly creator counts show almost no new use. I followed the counts. KYM returned HTTP 403, so I couldn't recheck its entry. I didn't repeat the risk checks beyond this run's search results, which showed no new concern.
 - **Re-verification (2026-11-02T22:16Z).** The stage stays `peaking`, with lower certainty. Both KYM entries are unchanged since 2026-10-21, and their newest dated example is from 2026-10-20. Trendhaus logged the trend on 2026-10-27 without metrics, and KYM posted a TikTok explainer around 2026-10-27 (dated from its video ID). I found no dated examples after 2026-10-24, no "overdone" posts, and no Reddit threads. Burger businesses posting it (2026-10-18 and 2026-10-20) are an early brand-use signal. The trend may be moving toward `saturated`, but I don't have the evidence to call it.
 - **Confidence lowered to medium (2026-11-02).** Four independent dated sources agree (KYM, the TikTok post, BrainrotHub, and Trendhaus), but none was published within three days of this check, so rule 2 no longer applies. Trendhaus doesn't cite KYM. It's an aggregator, so treat it as weak.
 - **No reference still.** The KYM cover image (`https://i.kym-cdn.com/entries/icons/facebook/000/057/655/wtopcover.jpg`) shows three clips. Each one shows a private person or part of one, including a blurred hand behind the caption in the cleanest panel. I couldn't crop the person out without losing the caption, so I deleted the still. Take a caption-only frame from the burger-wrapping video, https://www.tiktok.com/@ryu_da_sigma/video/7698167502018333965, and crop out the hands.

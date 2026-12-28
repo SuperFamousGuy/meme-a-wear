@@ -1,0 +1,21 @@
+{
+  "intent": "breaking_news",
+  "freshness_mode": "strict_recent",
+  "cluster_mode": "story",
+  "subqueries": [
+    {
+      "label": "primary",
+      "search_query": "new meme explained December 2026",
+      "ranking_query": "Which new memes went viral in late December 2026?",
+      "sources": ["reddit", "youtube", "tiktok", "instagram"],
+      "weight": 1.0
+    },
+    {
+      "label": "outoftheloop",
+      "search_query": "what is this meme everyone is posting",
+      "ranking_query": "Which meme are people asking about in the last two weeks?",
+      "sources": ["reddit", "youtube", "tiktok"],
+      "weight": 0.8
+    }
+  ]
+}
